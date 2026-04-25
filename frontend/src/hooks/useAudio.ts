@@ -3,6 +3,16 @@ import * as Tone from 'tone';
 
 let audioStarted = false;
 
+/** Available synth presets for different timbres */
+export type SynthPreset = 'synth' | 'am' | 'fm';
+
+/** Human-readable names for synth presets */
+export const SYNTH_PRESET_NAMES: Record<SynthPreset, { en: string; zh: string }> = {
+  synth: { en: 'Basic Synth', zh: '基本合成器' },
+  am: { en: 'AM Synth (Bell)', zh: 'AM合成器（钟声）' },
+  fm: { en: 'FM Synth (Bright)', zh: 'FM合成器（明亮）' },
+};
+
 /**
  * Initializes Tone.js AudioContext on first user interaction.
  * Must be called from a user-triggered event (click, keydown, etc.)
@@ -14,20 +24,57 @@ export async function initAudio(): Promise<void> {
   }
 }
 
+/** Create a synth instance based on preset type */
+function createSynthByPreset(
+  preset: SynthPreset,
+  volumeDb: number,
+): Tone.Synth | Tone.AMSynth | Tone.FMSynth {
+  let synth: Tone.Synth | Tone.AMSynth | Tone.FMSynth;
+  switch (preset) {
+    case 'am':
+      synth = new Tone.AMSynth();
+      break;
+    case 'fm':
+      synth = new Tone.FMSynth();
+      break;
+    default:
+      synth = new Tone.Synth();
+  }
+  synth.toDestination();
+  synth.volume.value = volumeDb;
+  return synth;
+}
+
 export function useAudio() {
-  const synthRef = useRef<Tone.Synth | null>(null);
+  const synthRef = useRef<Tone.Synth | Tone.AMSynth | Tone.FMSynth | null>(null);
   const polySynthRef = useRef<Tone.PolySynth | null>(null);
   const sequenceRef = useRef<Tone.Sequence | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [volume, setVolumeState] = useState(0); // in dB, range -40 to 0
+  const synthPresetRef = useRef<SynthPreset>('synth');
+  const [synthPreset, setSynthPresetState] = useState<SynthPreset>('synth');
 
   const ensureSynth = useCallback(() => {
     if (!synthRef.current) {
-      synthRef.current = new Tone.Synth().toDestination();
-      synthRef.current.volume.value = volume;
+      synthRef.current = createSynthByPreset(synthPresetRef.current, volume);
     }
     return synthRef.current;
   }, [volume]);
+
+  /** Change synth preset — disposes the current synth so next play creates a new one */
+  const setSynthPreset: (preset: SynthPreset) => void = useCallback(
+    (preset: SynthPreset) => {
+      if (synthPresetRef.current !== preset) {
+        if (synthRef.current) {
+          synthRef.current.dispose();
+          synthRef.current = null;
+        }
+        synthPresetRef.current = preset;
+        setSynthPresetState(preset);
+      }
+    },
+    [],
+  );
 
   const ensurePolySynth = useCallback(() => {
     if (!polySynthRef.current) {
@@ -162,6 +209,8 @@ export function useAudio() {
     volume,
     setVolume,
     initAudio,
+    synthPreset,
+    setSynthPreset,
   };
 }
 
