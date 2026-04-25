@@ -118,14 +118,62 @@
     "quiz": {
       "title": "Foundations of Sound Quiz",
       "submit": "Submit",
-      "next": "Next",
+      "next": "Next Question",
       "score": "Score",
       "correct": "Correct!",
       "incorrect": "Incorrect",
+      "correctAnswer": "Correct answer",
       "tryAgain": "Try Again",
       "complete": "Quiz Complete!",
       "yourScore": "Your Score",
-      "backToHome": "Back to Home"
+      "backToHome": "Back to Home",
+      "viewResults": "View Results",
+      "retry": "Retry Quiz",
+      "nextGroup": "Next: Scales & Modes",
+      "questionCount": "Question {{current}} of {{total}}",
+      "resultPerfect": "Perfect score! Excellent understanding of sound foundations!",
+      "resultGreat": "Great job! You have a solid grasp of the basics.",
+      "resultGood": "Good effort! Review the material and try again.",
+      "resultNeedsWork": "Keep practicing! Review the introduction and demo pages.",
+      "q1": {
+        "question": "What is the standard frequency of A4 (La4)?",
+        "a": "440 Hz",
+        "b": "523 Hz",
+        "c": "261 Hz",
+        "d": "330 Hz"
+      },
+      "q2": {
+        "question": "What is the approximate frequency of Middle C (C4)?",
+        "a": "440 Hz",
+        "b": "261.63 Hz",
+        "c": "329.63 Hz",
+        "d": "523.25 Hz"
+      },
+      "q3": {
+        "question": "What MIDI number corresponds to A4?",
+        "placeholder": "Enter MIDI number"
+      },
+      "q4": {
+        "question": "What MIDI number corresponds to Middle C (C4)?",
+        "placeholder": "Enter MIDI number"
+      },
+      "q5": {
+        "instruction": "Match each note name with its solfege equivalent:",
+        "notes": "Notes",
+        "solfege": "Solfege",
+        "selectNote": "Click a note to select it",
+        "selectSolfege": "Now click the matching solfege name"
+      },
+      "q6": {
+        "question": "C# and Db are the same pitch in equal temperament.",
+        "true": "True",
+        "false": "False"
+      },
+      "q7": {
+        "question": "E# and F are different pitches.",
+        "true": "True",
+        "false": "False"
+      }
     }
   },
   "group2": {

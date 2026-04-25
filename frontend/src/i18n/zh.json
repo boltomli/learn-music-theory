@@ -122,10 +122,58 @@
       "score": "分数",
       "correct": "正确！",
       "incorrect": "错误",
+      "correctAnswer": "正确答案",
       "tryAgain": "再试一次",
       "complete": "测验完成！",
       "yourScore": "你的分数",
-      "backToHome": "返回首页"
+      "backToHome": "返回首页",
+      "viewResults": "查看结果",
+      "retry": "重新测验",
+      "nextGroup": "下一组：音阶与调式",
+      "questionCount": "第 {{current}} 题，共 {{total}} 题",
+      "resultPerfect": "满分！你对声音基础知识掌握得非常出色！",
+      "resultGreat": "做得很好！你对基础知识有扎实的理解。",
+      "resultGood": "不错！复习一下材料再试试。",
+      "resultNeedsWork": "继续练习！回顾介绍和演示页面。",
+      "q1": {
+        "question": "A4（La4）的标准频率是多少？",
+        "a": "440 Hz",
+        "b": "523 Hz",
+        "c": "261 Hz",
+        "d": "330 Hz"
+      },
+      "q2": {
+        "question": "中央C（C4）的近似频率是多少？",
+        "a": "440 Hz",
+        "b": "261.63 Hz",
+        "c": "329.63 Hz",
+        "d": "523.25 Hz"
+      },
+      "q3": {
+        "question": "A4对应的MIDI编号是多少？",
+        "placeholder": "输入MIDI编号"
+      },
+      "q4": {
+        "question": "中央C（C4）对应的MIDI编号是多少？",
+        "placeholder": "输入MIDI编号"
+      },
+      "q5": {
+        "instruction": "将每个音名与其对应的唱名匹配：",
+        "notes": "音名",
+        "solfege": "唱名",
+        "selectNote": "点击一个音名来选择",
+        "selectSolfege": "点击对应的唱名"
+      },
+      "q6": {
+        "question": "在十二平均律中，C#和Db是同一个音高。",
+        "true": "正确",
+        "false": "错误"
+      },
+      "q7": {
+        "question": "E#和F是不同的音高。",
+        "true": "正确",
+        "false": "错误"
+      }
     }
   },
   "group2": {

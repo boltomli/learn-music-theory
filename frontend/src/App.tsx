@@ -4,6 +4,7 @@ import LandingPage from './pages/LandingPage';
 import GroupIntro from './pages/GroupIntro';
 import Group1Intro from './pages/Group1Intro';
 import Group1Demo from './pages/Group1Demo';
+import Group1Quiz from './pages/Group1Quiz';
 import GroupDemo from './pages/GroupDemo';
 import GroupQuiz from './pages/GroupQuiz';
 
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/group/1/intro" element={<Group1Intro />} />
           <Route path="/group/1/demo" element={<Group1Demo />} />
+          <Route path="/group/1/quiz" element={<Group1Quiz />} />
           <Route path="/group/:groupId/intro" element={<GroupIntro />} />
           <Route path="/group/:groupId/demo" element={<GroupDemo />} />
           <Route path="/group/:groupId/quiz" element={<GroupQuiz />} />
