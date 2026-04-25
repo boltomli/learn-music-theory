@@ -1,7 +1,8 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { useAudio, initAudio, type SynthPreset } from '../hooks/useAudio';
+import { initAudio, type SynthPreset } from '../hooks/useAudio';
+import { useSharedAudio } from '../context/AudioContext';
 import { useProgress } from '../hooks/useProgress';
 import notesData from '../data/notes.json';
 
@@ -557,7 +558,7 @@ export default function Group1Demo() {
     playNote,
     synthPreset,
     setSynthPreset,
-  } = useAudio();
+  } = useSharedAudio();
   const { markVisited } = useProgress();
 
   // Note picker state

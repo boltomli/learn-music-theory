@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { useAudio } from '../hooks/useAudio';
+import { useSharedAudio } from '../context/AudioContext';
 import { useProgress } from '../hooks/useProgress';
 import { useEffect } from 'react';
 import notesData from '../data/notes.json';
@@ -111,7 +111,7 @@ function NoteCard({
 
 function OctaveComparisonCard({ note1, note2 }: { note1: NoteEntry; note2: NoteEntry }) {
   const { t } = useTranslation();
-  const { playNote } = useAudio();
+  const { playNote } = useSharedAudio();
 
   const playBoth = async () => {
     await playNote(note1.fullName, '4n');
@@ -185,7 +185,7 @@ function OctaveComparisonCard({ note1, note2 }: { note1: NoteEntry; note2: NoteE
 // ─── Enharmonic Pair Card ────────────────────────────────────────────────────
 
 function EnharmonicPairCard({ sharp, flatName }: { sharp: NoteEntry; flatName: string }) {
-  const { playNote } = useAudio();
+  const { playNote } = useSharedAudio();
 
   const playPair = async () => {
     await playNote(sharp.fullName, '4n');
@@ -213,7 +213,7 @@ function EnharmonicPairCard({ sharp, flatName }: { sharp: NoteEntry; flatName: s
 
 function SolfegeTable() {
   const { t } = useTranslation();
-  const { playNote } = useAudio();
+  const { playNote } = useSharedAudio();
   const naturalNotes4 = getNaturalNotes(4);
 
   return (
@@ -275,7 +275,7 @@ function SolfegeTable() {
 
 export default function Group1Intro() {
   const { t } = useTranslation();
-  const { playNote } = useAudio();
+  const { playNote } = useSharedAudio();
   const { markVisited } = useProgress();
 
   // Mark this page as visited

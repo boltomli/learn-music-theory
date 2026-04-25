@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { useAudio } from '../hooks/useAudio';
+import { useSharedAudio } from '../context/AudioContext';
 
 interface AudioControlsProps {
   onPlay?: () => void;
@@ -18,7 +18,7 @@ export default function AudioControls({
   compact = false,
 }: AudioControlsProps) {
   const { t } = useTranslation();
-  const { isPlaying: isPlayingInternal, volume, setVolume, stop } = useAudio();
+  const { isPlaying: isPlayingInternal, volume, setVolume, stop } = useSharedAudio();
 
   const isPlaying = isPlayingProp !== undefined ? isPlayingProp : isPlayingInternal;
 
