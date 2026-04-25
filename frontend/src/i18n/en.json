@@ -1,0 +1,252 @@
+{
+  "site": {
+    "title": "Music Theory",
+    "description": "An interactive music theory learning website with 5 progressive groups"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Language",
+    "chinese": "中文",
+    "english": "English",
+    "backToHome": "Back to Home",
+    "breadcrumb": "Breadcrumb",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
+  },
+  "audio": {
+    "play": "Play",
+    "stop": "Stop",
+    "volume": "Volume",
+    "playing": "Playing..."
+  },
+  "progress": {
+    "unstarted": "Not started",
+    "inProgress": "In progress",
+    "completed": "Completed"
+  },
+  "groups": {
+    "1": {
+      "name": "Foundations of Sound",
+      "description": "Learn about notes, frequencies, MIDI, solfege, and octaves",
+      "intro": "Introduction",
+      "demo": "Demonstration",
+      "quiz": "Quiz"
+    },
+    "2": {
+      "name": "Scales & Modes",
+      "description": "Explore major, minor, and modal scales",
+      "intro": "Introduction",
+      "demo": "Demonstration",
+      "quiz": "Quiz"
+    },
+    "3": {
+      "name": "Intervals & Chords",
+      "description": "Understand intervals, triads, seventh chords, and inversions",
+      "intro": "Introduction",
+      "demo": "Demonstration",
+      "quiz": "Quiz"
+    },
+    "4": {
+      "name": "Keys & Progressions",
+      "description": "Master key signatures, diatonic chords, and common progressions",
+      "intro": "Introduction",
+      "demo": "Demonstration",
+      "quiz": "Quiz"
+    },
+    "5": {
+      "name": "Composition & Rhythm",
+      "description": "Create music with rhythm, drums, scores, and instruments",
+      "intro": "Introduction",
+      "demo": "Demonstration",
+      "quiz": "Quiz"
+    }
+  },
+  "group1": {
+    "intro": {
+      "title": "Foundations of Sound",
+      "musicalAlphabet": "The Musical Alphabet",
+      "musicalAlphabetDesc": "The musical alphabet consists of seven notes: C, D, E, F, G, A, B. After B, the pattern repeats at a higher pitch.",
+      "octaves": "Octaves",
+      "octavesDesc": "An octave is the interval between one musical pitch and another with double its frequency. For example, C4 and C5 are one octave apart.",
+      "frequency": "Frequency (Hz)",
+      "frequencyDesc": "Pitch is determined by the frequency of vibration, measured in Hertz (Hz). A4 (La4) is standardized at 440 Hz.",
+      "midi": "MIDI Numbers",
+      "midiDesc": "MIDI assigns a number to each note. Middle C (C4) is MIDI number 60. Each octave adds 12 to the MIDI number.",
+      "solfege": "Solfege System",
+      "solfegeDesc": "Solfege uses syllables to name notes: Do, Re, Mi, Fa, Sol, La, Ti (or Si). In fixed-do system, Do = C.",
+      "enharmonic": "Enharmonic Equivalents",
+      "enharmonicDesc": "Enharmonic equivalents are different names for the same pitch. For example, C# (C sharp) and Db (D flat) sound identical in equal temperament.",
+      "equalTemperament": "Equal Temperament (12-TET)",
+      "equalTemperamentDesc": "In equal temperament, the octave is divided into 12 equal semitones. This is the standard tuning system used in Western music."
+    },
+    "demo": {
+      "title": "Sound Explorer",
+      "notePicker": "Note Picker",
+      "selectNote": "Select a Note",
+      "selectOctave": "Select Octave",
+      "frequency": "Frequency",
+      "midiNumber": "MIDI Number",
+      "solfege": "Solfege",
+      "enharmonic": "Enharmonic",
+      "pianoKeyboard": "Piano Keyboard",
+      "octaveExplorer": "Octave Explorer",
+      "synthSelector": "Synth Selector"
+    },
+    "quiz": {
+      "title": "Foundations of Sound Quiz",
+      "submit": "Submit",
+      "next": "Next",
+      "score": "Score",
+      "correct": "Correct!",
+      "incorrect": "Incorrect",
+      "tryAgain": "Try Again",
+      "complete": "Quiz Complete!",
+      "yourScore": "Your Score",
+      "backToHome": "Back to Home"
+    }
+  },
+  "group2": {
+    "intro": {
+      "title": "Scales & Modes",
+      "scaleDefinition": "What is a Scale?",
+      "scaleDefinitionDesc": "A scale is a set of musical notes ordered by pitch. Scales form the basis of melody and harmony in music.",
+      "majorScale": "Major Scale",
+      "majorScaleDesc": "The major scale follows the pattern: Whole-Whole-Half-Whole-Whole-Whole-Half (W-W-H-W-W-W-H).",
+      "naturalMinor": "Natural Minor Scale",
+      "naturalMinorDesc": "The natural minor scale follows: Whole-Half-Whole-Whole-Half-Whole-Whole (W-H-W-W-H-W-W).",
+      "harmonicMinor": "Harmonic Minor Scale",
+      "harmonicMinorDesc": "The harmonic minor scale raises the 7th degree of the natural minor, creating a leading tone.",
+      "churchModes": "The 7 Church Modes",
+      "churchModesDesc": "The seven modes are: Ionian, Dorian, Phrygian, Lydian, Mixolydian, Aeolian, and Locrian.",
+      "scaleDegrees": "Scale Degree Names",
+      "scaleDegreesDesc": "Each degree has a name: 1=Tonic, 2=Supertonic, 3=Mediant, 4=Subdominant, 5=Dominant, 6=Submediant, 7=Leading Tone"
+    },
+    "demo": {
+      "title": "Scale Explorer",
+      "scaleBuilder": "Scale Builder",
+      "modeCarousel": "Mode Carousel",
+      "parallelExplorer": "Parallel Mode Explorer",
+      "fitnessScoring": "Scale Fitness"
+    },
+    "quiz": {
+      "title": "Scales & Modes Quiz",
+      "submit": "Submit",
+      "next": "Next",
+      "score": "Score",
+      "correct": "Correct!",
+      "incorrect": "Incorrect",
+      "complete": "Quiz Complete!",
+      "yourScore": "Your Score",
+      "backToHome": "Back to Home"
+    }
+  },
+  "group3": {
+    "intro": {
+      "title": "Intervals & Chords",
+      "intervalTerminology": "Interval Terminology",
+      "intervalTerminologyDesc": "An interval is the distance between two pitches. Intervals are measured in semitones and have names like major third, perfect fifth, etc.",
+      "consonance": "Consonance vs Dissonance",
+      "consonanceDesc": "Consonant intervals sound stable (unison, octave, perfect fifth). Dissonant intervals create tension (minor second, tritone).",
+      "triads": "Triads",
+      "triadsDesc": "A triad is a three-note chord. Types: Major (R-M3-m3), Minor (R-m3-M3), Diminished (R-m3-m3), Augmented (R-M3-M3).",
+      "seventhChords": "Seventh Chords",
+      "seventhChordsDesc": "Seventh chords add a fourth note. Types: maj7, m7, dom7, dim7, m7b5 (half-diminished).",
+      "inversions": "Inversions & Voicings",
+      "inversionsDesc": "Inversions change which chord tone is in the bass. Voicings (close, open, drop2, drop3) arrange chord tones in different spacings."
+    },
+    "demo": {
+      "title": "Interval & Chord Explorer",
+      "intervalCalculator": "Interval Calculator",
+      "chordBuilder": "Chord Builder",
+      "inversionExplorer": "Inversion Explorer",
+      "voicingComparator": "Voicing Comparator",
+      "chordIdentifier": "Chord Identifier",
+      "earTraining": "Ear Training"
+    },
+    "quiz": {
+      "title": "Intervals & Chords Quiz",
+      "submit": "Submit",
+      "next": "Next",
+      "score": "Score",
+      "correct": "Correct!",
+      "incorrect": "Incorrect",
+      "complete": "Quiz Complete!",
+      "yourScore": "Your Score",
+      "backToHome": "Back to Home"
+    }
+  },
+  "group4": {
+    "intro": {
+      "title": "Keys & Progressions",
+      "keySignatures": "Key Signatures",
+      "keySignaturesDesc": "A key signature tells you which notes are sharp or flat in a key. Major and minor keys share key signatures (relative keys).",
+      "diatonicChords": "Diatonic Chords",
+      "diatonicChordsDesc": "In a major key, the diatonic chords are: I (major), ii (minor), iii (minor), IV (major), V (major), vi (minor), vii° (diminished).",
+      "commonProgressions": "Common Progressions",
+      "commonProgressionsDesc": "Popular progressions include: I-IV-V-I, I-V-vi-IV, ii-V-I, and 12-bar blues.",
+      "secondaryDominants": "Secondary Dominants",
+      "secondaryDominantsDesc": "A secondary dominant is a dominant chord that resolves to a non-tonic chord. For example, V/V (five of five).",
+      "borrowedChords": "Borrowed Chords",
+      "borrowedChordsDesc": "Borrowed chords come from the parallel minor key. For example, in C major, using Fm (borrowed from C minor).",
+      "relativeAndParallel": "Relative & Parallel Keys",
+      "relativeAndParallelDesc": "Relative keys share key signatures (C major / A minor). Parallel keys share the same tonic (C major / C minor)."
+    },
+    "demo": {
+      "title": "Key & Progression Explorer",
+      "keyExplorer": "Key Explorer",
+      "progressionPlayer": "Progression Player",
+      "romanNumeralBuilder": "Roman Numeral Builder",
+      "secondaryDominantFinder": "Secondary Dominant Finder",
+      "modulationVisualizer": "Modulation Visualizer",
+      "keyDetection": "Key Detection"
+    },
+    "quiz": {
+      "title": "Keys & Progressions Quiz",
+      "submit": "Submit",
+      "next": "Next",
+      "score": "Score",
+      "correct": "Correct!",
+      "incorrect": "Incorrect",
+      "complete": "Quiz Complete!",
+      "yourScore": "Your Score",
+      "backToHome": "Back to Home"
+    }
+  },
+  "group5": {
+    "intro": {
+      "title": "Composition & Rhythm",
+      "rhythmFundamentals": "Rhythm Fundamentals",
+      "rhythmFundamentalsDesc": "Rhythm is the pattern of beats in music. Beats are grouped into measures using time signatures (4/4, 3/4, 6/8).",
+      "noteDurations": "Note Durations",
+      "noteDurationsDesc": "Notes have different lengths: whole (4 beats), half (2), quarter (1), eighth (0.5), sixteenth (0.25). Dotted notes add half their value.",
+      "drumPatterns": "Drum Patterns & Percussion",
+      "drumPatternsDesc": "Drum patterns use percussion instruments like kick, snare, and hi-hat to create rhythmic foundations.",
+      "scoreBuilding": "Building Musical Scores",
+      "scoreBuildingDesc": "A musical score contains multiple parts (instruments), sections, and measures arranged together.",
+      "instruments": "Instruments & Fretboards",
+      "instrumentsDesc": "Fretboard instruments like guitar use diagrams to show note positions. Different instruments have unique timbres.",
+      "export": "Export (MIDI & Audio)",
+      "exportDesc": "Compositions can be exported as MIDI files or rendered as audio for playback and sharing."
+    },
+    "demo": {
+      "title": "Composition Workshop",
+      "timeSignatureSelector": "Time Signature Selector",
+      "rhythmBuilder": "Rhythm Builder",
+      "drumPatternBrowser": "Drum Pattern Browser",
+      "scoreEditor": "Score Editor",
+      "fretboardExplorer": "Fretboard Explorer",
+      "exportTool": "Export Tool"
+    },
+    "quiz": {
+      "title": "Composition & Rhythm Quiz",
+      "submit": "Submit",
+      "next": "Next",
+      "score": "Score",
+      "correct": "Correct!",
+      "incorrect": "Incorrect",
+      "complete": "Quiz Complete!",
+      "yourScore": "Your Score",
+      "backToHome": "Back to Home"
+    }
+  }
+}

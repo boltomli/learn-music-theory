@@ -1,0 +1,252 @@
+{
+  "site": {
+    "title": "音乐理论",
+    "description": "一个互动式的音乐理论学习网站，包含5个渐进式学习组"
+  },
+  "nav": {
+    "home": "首页",
+    "language": "语言",
+    "chinese": "中文",
+    "english": "English",
+    "backToHome": "返回首页",
+    "breadcrumb": "面包屑导航",
+    "menu": "菜单",
+    "closeMenu": "关闭菜单"
+  },
+  "audio": {
+    "play": "播放",
+    "stop": "停止",
+    "volume": "音量",
+    "playing": "播放中..."
+  },
+  "progress": {
+    "unstarted": "未开始",
+    "inProgress": "进行中",
+    "completed": "已完成"
+  },
+  "groups": {
+    "1": {
+      "name": "声音基础",
+      "description": "学习音符、频率、MIDI、唱名和八度",
+      "intro": "介绍",
+      "demo": "演示",
+      "quiz": "提问"
+    },
+    "2": {
+      "name": "音阶与调式",
+      "description": "探索大调、小调和教会调式",
+      "intro": "介绍",
+      "demo": "演示",
+      "quiz": "提问"
+    },
+    "3": {
+      "name": "音程与和弦",
+      "description": "理解音程、三和弦、七和弦和转位",
+      "intro": "介绍",
+      "demo": "演示",
+      "quiz": "提问"
+    },
+    "4": {
+      "name": "调性与进行",
+      "description": "掌握调号、调内和弦和常见和弦进行",
+      "intro": "介绍",
+      "demo": "演示",
+      "quiz": "提问"
+    },
+    "5": {
+      "name": "作曲与节奏",
+      "description": "用节奏、鼓点、乐谱和乐器创作音乐",
+      "intro": "介绍",
+      "demo": "演示",
+      "quiz": "提问"
+    }
+  },
+  "group1": {
+    "intro": {
+      "title": "声音基础",
+      "musicalAlphabet": "音名字母表",
+      "musicalAlphabetDesc": "音乐字母表由七个音符组成：C、D、E、F、G、A、B。B之后，模式在更高音高上重复。",
+      "octaves": "八度",
+      "octavesDesc": "八度是一个音高到另一个频率为其两倍的音高之间的音程。例如，C4和C5相隔一个八度。",
+      "frequency": "频率（赫兹）",
+      "frequencyDesc": "音高由振动频率决定，以赫兹（Hz）为单位。A4（La4）标准化为440赫兹。",
+      "midi": "MIDI编号",
+      "midiDesc": "MIDI为每个音符分配一个数字。中央C（C4）的MIDI编号为60。每个八度增加12。",
+      "solfege": "唱名体系",
+      "solfegeDesc": "唱名使用音节命名音符：Do、Re、Mi、Fa、Sol、La、Ti（或Si）。在固定唱名法中，Do = C。",
+      "enharmonic": "等音",
+      "enharmonicDesc": "等音是同一音高的不同名称。例如，C#（升C）和Db（降D）在十二平均律中听起来完全相同。",
+      "equalTemperament": "十二平均律（12-TET）",
+      "equalTemperamentDesc": "在十二平均律中，八度被分为12个相等的半音。这是西方音乐中使用的标准调音系统。"
+    },
+    "demo": {
+      "title": "声音探索器",
+      "notePicker": "音符选择器",
+      "selectNote": "选择音符",
+      "selectOctave": "选择八度",
+      "frequency": "频率",
+      "midiNumber": "MIDI编号",
+      "solfege": "唱名",
+      "enharmonic": "等音",
+      "pianoKeyboard": "钢琴键盘",
+      "octaveExplorer": "八度探索器",
+      "synthSelector": "合成器选择器"
+    },
+    "quiz": {
+      "title": "声音基础测验",
+      "submit": "提交",
+      "next": "下一题",
+      "score": "分数",
+      "correct": "正确！",
+      "incorrect": "错误",
+      "tryAgain": "再试一次",
+      "complete": "测验完成！",
+      "yourScore": "你的分数",
+      "backToHome": "返回首页"
+    }
+  },
+  "group2": {
+    "intro": {
+      "title": "音阶与调式",
+      "scaleDefinition": "什么是音阶？",
+      "scaleDefinitionDesc": "音阶是一组按音高排列的音符。音阶是音乐中旋律和和声的基础。",
+      "majorScale": "大调音阶",
+      "majorScaleDesc": "大调音阶遵循以下模式：全-全-半-全-全-全-半（W-W-H-W-W-W-H）。",
+      "naturalMinor": "自然小调音阶",
+      "naturalMinorDesc": "自然小调音阶遵循：全-半-全-全-半-全-全（W-H-W-W-H-W-W）。",
+      "harmonicMinor": "和声小调音阶",
+      "harmonicMinorDesc": "和声小调音阶将自然小调的第7级升高半音，创造导音。",
+      "churchModes": "七种教会调式",
+      "churchModesDesc": "七种调式为：伊奥尼亚、多利亚、弗里吉亚、利底亚、混合利底亚、爱奥尼亚和洛克里亚。",
+      "scaleDegrees": "音阶级数名称",
+      "scaleDegreesDesc": "每个级数都有名称：1=主音，2=上主音，3=中音，4=下属音，5=属音，6=下中音，7=导音"
+    },
+    "demo": {
+      "title": "音阶探索器",
+      "scaleBuilder": "音阶构建器",
+      "modeCarousel": "调式轮播",
+      "parallelExplorer": "平行调式探索器",
+      "fitnessScoring": "音阶适合度"
+    },
+    "quiz": {
+      "title": "音阶与调式测验",
+      "submit": "提交",
+      "next": "下一题",
+      "score": "分数",
+      "correct": "正确！",
+      "incorrect": "错误",
+      "complete": "测验完成！",
+      "yourScore": "你的分数",
+      "backToHome": "返回首页"
+    }
+  },
+  "group3": {
+    "intro": {
+      "title": "音程与和弦",
+      "intervalTerminology": "音程术语",
+      "intervalTerminologyDesc": "音程是两个音高之间的距离。音程以半音为单位测量，有大三度、纯五度等名称。",
+      "consonance": "协和与不协和",
+      "consonanceDesc": "协和音程听起来稳定（同度、八度、纯五度）。不协和音程产生张力（小二度、三全音）。",
+      "triads": "三和弦",
+      "triadsDesc": "三和弦是三个音的和弦。类型：大三和弦（根-大三-小三），小三和弦（根-小三-大三），减三和弦（根-小三-小三），增三和弦（根-大三-大三）。",
+      "seventhChords": "七和弦",
+      "seventhChordsDesc": "七和弦增加第四个音。类型：大七和弦、小七和弦、属七和弦、减七和弦、半减七和弦。",
+      "inversions": "转位与排列法",
+      "inversionsDesc": "转位改变和弦中哪个音在低音位置。排列法（密集、开放、drop2、drop3）以不同间距排列和弦音。"
+    },
+    "demo": {
+      "title": "音程与和弦探索器",
+      "intervalCalculator": "音程计算器",
+      "chordBuilder": "和弦构建器",
+      "inversionExplorer": "转位探索器",
+      "voicingComparator": "排列法比较器",
+      "chordIdentifier": "和弦识别器",
+      "earTraining": "听音训练"
+    },
+    "quiz": {
+      "title": "音程与和弦测验",
+      "submit": "提交",
+      "next": "下一题",
+      "score": "分数",
+      "correct": "正确！",
+      "incorrect": "错误",
+      "complete": "测验完成！",
+      "yourScore": "你的分数",
+      "backToHome": "返回首页"
+    }
+  },
+  "group4": {
+    "intro": {
+      "title": "调性与进行",
+      "keySignatures": "调号",
+      "keySignaturesDesc": "调号告诉你一个调中哪些音符是升号或降号。大调和小调共享调号（关系调）。",
+      "diatonicChords": "调内和弦",
+      "diatonicChordsDesc": "在大调中，调内和弦为：I（大），ii（小），iii（小），IV（大），V（大），vi（小），vii°（减）。",
+      "commonProgressions": "常见和弦进行",
+      "commonProgressionsDesc": "流行和弦进行包括：I-IV-V-I、I-V-vi-IV、ii-V-I和12小节布鲁斯。",
+      "secondaryDominants": "副属和弦",
+      "secondaryDominantsDesc": "副属和弦是解决到非主音和弦的属和弦。例如，V/V（属和弦的属和弦）。",
+      "borrowedChords": "借用和弦",
+      "borrowedChordsDesc": "借用和弦来自同主音小调。例如，在C大调中使用Fm（从C小调借用）。",
+      "relativeAndParallel": "关系调与同主音调",
+      "relativeAndParallelDesc": "关系调共享调号（C大调/A小调）。同主音调共享同一主音（C大调/C小调）。"
+    },
+    "demo": {
+      "title": "调性与进行探索器",
+      "keyExplorer": "调性探索器",
+      "progressionPlayer": "进行播放器",
+      "romanNumeralBuilder": "罗马数字构建器",
+      "secondaryDominantFinder": "副属和弦查找器",
+      "modulationVisualizer": "转调可视化器",
+      "keyDetection": "调性检测"
+    },
+    "quiz": {
+      "title": "调性与进行测验",
+      "submit": "提交",
+      "next": "下一题",
+      "score": "分数",
+      "correct": "正确！",
+      "incorrect": "错误",
+      "complete": "测验完成！",
+      "yourScore": "你的分数",
+      "backToHome": "返回首页"
+    }
+  },
+  "group5": {
+    "intro": {
+      "title": "作曲与节奏",
+      "rhythmFundamentals": "节奏基础",
+      "rhythmFundamentalsDesc": "节奏是音乐中拍子的模式。拍子使用拍号（4/4、3/4、6/8）分组为小节。",
+      "noteDurations": "音符时值",
+      "noteDurationsDesc": "音符有不同的长度：全音符（4拍），二分音符（2拍），四分音符（1拍），八分音符（0.5拍），十六分音符（0.25拍）。附点音符增加一半时值。",
+      "drumPatterns": "鼓点模式与打击乐",
+      "drumPatternsDesc": "鼓点模式使用打击乐器如底鼓、军鼓和踩镲来创造节奏基础。",
+      "scoreBuilding": "构建乐谱",
+      "scoreBuildingDesc": "乐谱包含多个声部（乐器）、乐段和小节。",
+      "instruments": "乐器与指板",
+      "instrumentsDesc": "指板乐器如吉他使用图表显示音符位置。不同乐器有独特的音色。",
+      "export": "导出（MIDI与音频）",
+      "exportDesc": "作品可以导出为MIDI文件或渲染为音频，用于播放和分享。"
+    },
+    "demo": {
+      "title": "作曲工作坊",
+      "timeSignatureSelector": "拍号选择器",
+      "rhythmBuilder": "节奏构建器",
+      "drumPatternBrowser": "鼓点模式浏览器",
+      "scoreEditor": "乐谱编辑器",
+      "fretboardExplorer": "指板探索器",
+      "exportTool": "导出工具"
+    },
+    "quiz": {
+      "title": "作曲与节奏测验",
+      "submit": "提交",
+      "next": "下一题",
+      "score": "分数",
+      "correct": "正确！",
+      "incorrect": "错误",
+      "complete": "测验完成！",
+      "yourScore": "你的分数",
+      "backToHome": "返回首页"
+    }
+  }
+}
