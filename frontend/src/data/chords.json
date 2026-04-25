@@ -1,0 +1,3054 @@
+{
+  "generated": "2026-04-25T13:27:01.375388+00:00",
+  "count": 108,
+  "data": [
+    {
+      "root": "C",
+      "type": "major",
+      "displayName": "C Major",
+      "symbol": "C",
+      "quality": "major",
+      "notes": [
+        "C",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "E4",
+        "G4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "C",
+      "type": "minor",
+      "displayName": "C Minor",
+      "symbol": "Cm",
+      "quality": "minor",
+      "notes": [
+        "C",
+        "D#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D#4",
+        "G4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "C",
+      "type": "diminished",
+      "displayName": "C Diminished",
+      "symbol": "Cdim",
+      "quality": "diminished",
+      "notes": [
+        "C",
+        "D#",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D#4",
+        "F#4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "C",
+      "type": "augmented",
+      "displayName": "C Augmented",
+      "symbol": "Caug",
+      "quality": "augmented",
+      "notes": [
+        "C",
+        "E",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "E4",
+        "G#4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "C",
+      "type": "major 7th",
+      "displayName": "C Major 7th",
+      "symbol": "Cmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "E4",
+        "G4",
+        "B4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "C",
+      "type": "minor 7th",
+      "displayName": "C Minor 7th",
+      "symbol": "Cm7",
+      "quality": "minor 7th",
+      "notes": [
+        "C",
+        "D#",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D#4",
+        "G4",
+        "A#4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "C",
+      "type": "dominant 7th",
+      "displayName": "C Dominant 7th",
+      "symbol": "C7",
+      "quality": "dominant 7th",
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "E4",
+        "G4",
+        "A#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "C",
+      "type": "diminished 7th",
+      "displayName": "C Diminished 7th",
+      "symbol": "Cdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "C",
+        "D#",
+        "F#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D#4",
+        "F#4",
+        "A4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "C",
+      "type": "half-diminished 7th",
+      "displayName": "C Half-Diminished 7th",
+      "symbol": "Cm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "C",
+        "D#",
+        "F#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D#4",
+        "F#4",
+        "A#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "major",
+      "displayName": "Db Major",
+      "symbol": "Db",
+      "quality": "major",
+      "notes": [
+        "Db",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "F4",
+        "G#4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "minor",
+      "displayName": "Db Minor",
+      "symbol": "Dbm",
+      "quality": "minor",
+      "notes": [
+        "Db",
+        "E",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "E4",
+        "G#4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "diminished",
+      "displayName": "Db Diminished",
+      "symbol": "Dbdim",
+      "quality": "diminished",
+      "notes": [
+        "Db",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "E4",
+        "G4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "augmented",
+      "displayName": "Db Augmented",
+      "symbol": "Dbaug",
+      "quality": "augmented",
+      "notes": [
+        "Db",
+        "F",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "F4",
+        "A4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "major 7th",
+      "displayName": "Db Major 7th",
+      "symbol": "Dbmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "Db",
+        "F",
+        "G#",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "F4",
+        "G#4",
+        "C4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "minor 7th",
+      "displayName": "Db Minor 7th",
+      "symbol": "Dbm7",
+      "quality": "minor 7th",
+      "notes": [
+        "Db",
+        "E",
+        "G#",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "E4",
+        "G#4",
+        "B4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "dominant 7th",
+      "displayName": "Db Dominant 7th",
+      "symbol": "Db7",
+      "quality": "dominant 7th",
+      "notes": [
+        "Db",
+        "F",
+        "G#",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "F4",
+        "G#4",
+        "B4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "diminished 7th",
+      "displayName": "Db Diminished 7th",
+      "symbol": "Dbdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "Db",
+        "E",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "E4",
+        "G4",
+        "A#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "Db",
+      "type": "half-diminished 7th",
+      "displayName": "Db Half-Diminished 7th",
+      "symbol": "Dbm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "Db",
+        "E",
+        "G",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "E4",
+        "G4",
+        "B4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "D",
+      "type": "major",
+      "displayName": "D Major",
+      "symbol": "D",
+      "quality": "major",
+      "notes": [
+        "D",
+        "F#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F#4",
+        "A4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "D",
+      "type": "minor",
+      "displayName": "D Minor",
+      "symbol": "Dm",
+      "quality": "minor",
+      "notes": [
+        "D",
+        "F",
+        "A"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F4",
+        "A4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "D",
+      "type": "diminished",
+      "displayName": "D Diminished",
+      "symbol": "Ddim",
+      "quality": "diminished",
+      "notes": [
+        "D",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F4",
+        "G#4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "D",
+      "type": "augmented",
+      "displayName": "D Augmented",
+      "symbol": "Daug",
+      "quality": "augmented",
+      "notes": [
+        "D",
+        "F#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F#4",
+        "A#4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "D",
+      "type": "major 7th",
+      "displayName": "D Major 7th",
+      "symbol": "Dmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "D",
+        "F#",
+        "A",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F#4",
+        "A4",
+        "C#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "D",
+      "type": "minor 7th",
+      "displayName": "D Minor 7th",
+      "symbol": "Dm7",
+      "quality": "minor 7th",
+      "notes": [
+        "D",
+        "F",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F4",
+        "A4",
+        "C4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "D",
+      "type": "dominant 7th",
+      "displayName": "D Dominant 7th",
+      "symbol": "D7",
+      "quality": "dominant 7th",
+      "notes": [
+        "D",
+        "F#",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F#4",
+        "A4",
+        "C4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "D",
+      "type": "diminished 7th",
+      "displayName": "D Diminished 7th",
+      "symbol": "Ddim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "D",
+        "F",
+        "G#",
+        "B"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F4",
+        "G#4",
+        "B4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "D",
+      "type": "half-diminished 7th",
+      "displayName": "D Half-Diminished 7th",
+      "symbol": "Dm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "D",
+        "F",
+        "G#",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "F4",
+        "G#4",
+        "C4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "major",
+      "displayName": "Eb Major",
+      "symbol": "Eb",
+      "quality": "major",
+      "notes": [
+        "Eb",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "G4",
+        "A#4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "minor",
+      "displayName": "Eb Minor",
+      "symbol": "Ebm",
+      "quality": "minor",
+      "notes": [
+        "Eb",
+        "F#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F#4",
+        "A#4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "diminished",
+      "displayName": "Eb Diminished",
+      "symbol": "Ebdim",
+      "quality": "diminished",
+      "notes": [
+        "Eb",
+        "F#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F#4",
+        "A4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "augmented",
+      "displayName": "Eb Augmented",
+      "symbol": "Ebaug",
+      "quality": "augmented",
+      "notes": [
+        "Eb",
+        "G",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "G4",
+        "B4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "major 7th",
+      "displayName": "Eb Major 7th",
+      "symbol": "Ebmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "Eb",
+        "G",
+        "A#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "G4",
+        "A#4",
+        "D4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "minor 7th",
+      "displayName": "Eb Minor 7th",
+      "symbol": "Ebm7",
+      "quality": "minor 7th",
+      "notes": [
+        "Eb",
+        "F#",
+        "A#",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F#4",
+        "A#4",
+        "C#4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "dominant 7th",
+      "displayName": "Eb Dominant 7th",
+      "symbol": "Eb7",
+      "quality": "dominant 7th",
+      "notes": [
+        "Eb",
+        "G",
+        "A#",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "G4",
+        "A#4",
+        "C#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "diminished 7th",
+      "displayName": "Eb Diminished 7th",
+      "symbol": "Ebdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "Eb",
+        "F#",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F#4",
+        "A4",
+        "C4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "Eb",
+      "type": "half-diminished 7th",
+      "displayName": "Eb Half-Diminished 7th",
+      "symbol": "Ebm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "Eb",
+        "F#",
+        "A",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F#4",
+        "A4",
+        "C#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "E",
+      "type": "major",
+      "displayName": "E Major",
+      "symbol": "E",
+      "quality": "major",
+      "notes": [
+        "E",
+        "G#",
+        "B"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G#4",
+        "B4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "E",
+      "type": "minor",
+      "displayName": "E Minor",
+      "symbol": "Em",
+      "quality": "minor",
+      "notes": [
+        "E",
+        "G",
+        "B"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G4",
+        "B4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "E",
+      "type": "diminished",
+      "displayName": "E Diminished",
+      "symbol": "Edim",
+      "quality": "diminished",
+      "notes": [
+        "E",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G4",
+        "A#4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "E",
+      "type": "augmented",
+      "displayName": "E Augmented",
+      "symbol": "Eaug",
+      "quality": "augmented",
+      "notes": [
+        "E",
+        "G#",
+        "C"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G#4",
+        "C4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "E",
+      "type": "major 7th",
+      "displayName": "E Major 7th",
+      "symbol": "Emaj7",
+      "quality": "major 7th",
+      "notes": [
+        "E",
+        "G#",
+        "B",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G#4",
+        "B4",
+        "D#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "E",
+      "type": "minor 7th",
+      "displayName": "E Minor 7th",
+      "symbol": "Em7",
+      "quality": "minor 7th",
+      "notes": [
+        "E",
+        "G",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G4",
+        "B4",
+        "D4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "E",
+      "type": "dominant 7th",
+      "displayName": "E Dominant 7th",
+      "symbol": "E7",
+      "quality": "dominant 7th",
+      "notes": [
+        "E",
+        "G#",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G#4",
+        "B4",
+        "D4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "E",
+      "type": "diminished 7th",
+      "displayName": "E Diminished 7th",
+      "symbol": "Edim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "E",
+        "G",
+        "A#",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G4",
+        "A#4",
+        "C#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "E",
+      "type": "half-diminished 7th",
+      "displayName": "E Half-Diminished 7th",
+      "symbol": "Em7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "E",
+        "G",
+        "A#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "G4",
+        "A#4",
+        "D4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "F",
+      "type": "major",
+      "displayName": "F Major",
+      "symbol": "F",
+      "quality": "major",
+      "notes": [
+        "F",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "A4",
+        "C4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "F",
+      "type": "minor",
+      "displayName": "F Minor",
+      "symbol": "Fm",
+      "quality": "minor",
+      "notes": [
+        "F",
+        "G#",
+        "C"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G#4",
+        "C4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "F",
+      "type": "diminished",
+      "displayName": "F Diminished",
+      "symbol": "Fdim",
+      "quality": "diminished",
+      "notes": [
+        "F",
+        "G#",
+        "B"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G#4",
+        "B4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "F",
+      "type": "augmented",
+      "displayName": "F Augmented",
+      "symbol": "Faug",
+      "quality": "augmented",
+      "notes": [
+        "F",
+        "A",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "A4",
+        "C#4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "F",
+      "type": "major 7th",
+      "displayName": "F Major 7th",
+      "symbol": "Fmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "F",
+        "A",
+        "C",
+        "E"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "A4",
+        "C4",
+        "E4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "F",
+      "type": "minor 7th",
+      "displayName": "F Minor 7th",
+      "symbol": "Fm7",
+      "quality": "minor 7th",
+      "notes": [
+        "F",
+        "G#",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G#4",
+        "C4",
+        "D#4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "F",
+      "type": "dominant 7th",
+      "displayName": "F Dominant 7th",
+      "symbol": "F7",
+      "quality": "dominant 7th",
+      "notes": [
+        "F",
+        "A",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "A4",
+        "C4",
+        "D#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "F",
+      "type": "diminished 7th",
+      "displayName": "F Diminished 7th",
+      "symbol": "Fdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "F",
+        "G#",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G#4",
+        "B4",
+        "D4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "F",
+      "type": "half-diminished 7th",
+      "displayName": "F Half-Diminished 7th",
+      "symbol": "Fm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "F",
+        "G#",
+        "B",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G#4",
+        "B4",
+        "D#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "major",
+      "displayName": "Gb Major",
+      "symbol": "Gb",
+      "quality": "major",
+      "notes": [
+        "Gb",
+        "A#",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A#4",
+        "C#4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "minor",
+      "displayName": "Gb Minor",
+      "symbol": "Gbm",
+      "quality": "minor",
+      "notes": [
+        "Gb",
+        "A",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A4",
+        "C#4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "diminished",
+      "displayName": "Gb Diminished",
+      "symbol": "Gbdim",
+      "quality": "diminished",
+      "notes": [
+        "Gb",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A4",
+        "C4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "augmented",
+      "displayName": "Gb Augmented",
+      "symbol": "Gbaug",
+      "quality": "augmented",
+      "notes": [
+        "Gb",
+        "A#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A#4",
+        "D4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "major 7th",
+      "displayName": "Gb Major 7th",
+      "symbol": "Gbmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "Gb",
+        "A#",
+        "C#",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A#4",
+        "C#4",
+        "F4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "minor 7th",
+      "displayName": "Gb Minor 7th",
+      "symbol": "Gbm7",
+      "quality": "minor 7th",
+      "notes": [
+        "Gb",
+        "A",
+        "C#",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A4",
+        "C#4",
+        "E4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "dominant 7th",
+      "displayName": "Gb Dominant 7th",
+      "symbol": "Gb7",
+      "quality": "dominant 7th",
+      "notes": [
+        "Gb",
+        "A#",
+        "C#",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A#4",
+        "C#4",
+        "E4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "diminished 7th",
+      "displayName": "Gb Diminished 7th",
+      "symbol": "Gbdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "Gb",
+        "A",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A4",
+        "C4",
+        "D#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "Gb",
+      "type": "half-diminished 7th",
+      "displayName": "Gb Half-Diminished 7th",
+      "symbol": "Gbm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "Gb",
+        "A",
+        "C",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "A4",
+        "C4",
+        "E4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "G",
+      "type": "major",
+      "displayName": "G Major",
+      "symbol": "G",
+      "quality": "major",
+      "notes": [
+        "G",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "B4",
+        "D4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "G",
+      "type": "minor",
+      "displayName": "G Minor",
+      "symbol": "Gm",
+      "quality": "minor",
+      "notes": [
+        "G",
+        "A#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A#4",
+        "D4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "G",
+      "type": "diminished",
+      "displayName": "G Diminished",
+      "symbol": "Gdim",
+      "quality": "diminished",
+      "notes": [
+        "G",
+        "A#",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A#4",
+        "C#4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "G",
+      "type": "augmented",
+      "displayName": "G Augmented",
+      "symbol": "Gaug",
+      "quality": "augmented",
+      "notes": [
+        "G",
+        "B",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "B4",
+        "D#4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "G",
+      "type": "major 7th",
+      "displayName": "G Major 7th",
+      "symbol": "Gmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "G",
+        "B",
+        "D",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "B4",
+        "D4",
+        "F#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "G",
+      "type": "minor 7th",
+      "displayName": "G Minor 7th",
+      "symbol": "Gm7",
+      "quality": "minor 7th",
+      "notes": [
+        "G",
+        "A#",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A#4",
+        "D4",
+        "F4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "G",
+      "type": "dominant 7th",
+      "displayName": "G Dominant 7th",
+      "symbol": "G7",
+      "quality": "dominant 7th",
+      "notes": [
+        "G",
+        "B",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "B4",
+        "D4",
+        "F4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "G",
+      "type": "diminished 7th",
+      "displayName": "G Diminished 7th",
+      "symbol": "Gdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "G",
+        "A#",
+        "C#",
+        "E"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A#4",
+        "C#4",
+        "E4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "G",
+      "type": "half-diminished 7th",
+      "displayName": "G Half-Diminished 7th",
+      "symbol": "Gm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "G",
+        "A#",
+        "C#",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A#4",
+        "C#4",
+        "F4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "major",
+      "displayName": "Ab Major",
+      "symbol": "Ab",
+      "quality": "major",
+      "notes": [
+        "Ab",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "C4",
+        "D#4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "minor",
+      "displayName": "Ab Minor",
+      "symbol": "Abm",
+      "quality": "minor",
+      "notes": [
+        "Ab",
+        "B",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "B4",
+        "D#4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "diminished",
+      "displayName": "Ab Diminished",
+      "symbol": "Abdim",
+      "quality": "diminished",
+      "notes": [
+        "Ab",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "B4",
+        "D4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "augmented",
+      "displayName": "Ab Augmented",
+      "symbol": "Abaug",
+      "quality": "augmented",
+      "notes": [
+        "Ab",
+        "C",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "C4",
+        "E4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "major 7th",
+      "displayName": "Ab Major 7th",
+      "symbol": "Abmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "Ab",
+        "C",
+        "D#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "C4",
+        "D#4",
+        "G4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "minor 7th",
+      "displayName": "Ab Minor 7th",
+      "symbol": "Abm7",
+      "quality": "minor 7th",
+      "notes": [
+        "Ab",
+        "B",
+        "D#",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "B4",
+        "D#4",
+        "F#4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "dominant 7th",
+      "displayName": "Ab Dominant 7th",
+      "symbol": "Ab7",
+      "quality": "dominant 7th",
+      "notes": [
+        "Ab",
+        "C",
+        "D#",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "C4",
+        "D#4",
+        "F#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "diminished 7th",
+      "displayName": "Ab Diminished 7th",
+      "symbol": "Abdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "Ab",
+        "B",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "B4",
+        "D4",
+        "F4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "Ab",
+      "type": "half-diminished 7th",
+      "displayName": "Ab Half-Diminished 7th",
+      "symbol": "Abm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "Ab",
+        "B",
+        "D",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "B4",
+        "D4",
+        "F#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "A",
+      "type": "major",
+      "displayName": "A Major",
+      "symbol": "A",
+      "quality": "major",
+      "notes": [
+        "A",
+        "C#",
+        "E"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C#4",
+        "E4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "A",
+      "type": "minor",
+      "displayName": "A Minor",
+      "symbol": "Am",
+      "quality": "minor",
+      "notes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C4",
+        "E4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "A",
+      "type": "diminished",
+      "displayName": "A Diminished",
+      "symbol": "Adim",
+      "quality": "diminished",
+      "notes": [
+        "A",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C4",
+        "D#4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "A",
+      "type": "augmented",
+      "displayName": "A Augmented",
+      "symbol": "Aaug",
+      "quality": "augmented",
+      "notes": [
+        "A",
+        "C#",
+        "F"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C#4",
+        "F4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "A",
+      "type": "major 7th",
+      "displayName": "A Major 7th",
+      "symbol": "Amaj7",
+      "quality": "major 7th",
+      "notes": [
+        "A",
+        "C#",
+        "E",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C#4",
+        "E4",
+        "G#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "A",
+      "type": "minor 7th",
+      "displayName": "A Minor 7th",
+      "symbol": "Am7",
+      "quality": "minor 7th",
+      "notes": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C4",
+        "E4",
+        "G4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "A",
+      "type": "dominant 7th",
+      "displayName": "A Dominant 7th",
+      "symbol": "A7",
+      "quality": "dominant 7th",
+      "notes": [
+        "A",
+        "C#",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C#4",
+        "E4",
+        "G4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "A",
+      "type": "diminished 7th",
+      "displayName": "A Diminished 7th",
+      "symbol": "Adim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "A",
+        "C",
+        "D#",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C4",
+        "D#4",
+        "F#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "A",
+      "type": "half-diminished 7th",
+      "displayName": "A Half-Diminished 7th",
+      "symbol": "Am7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "A",
+        "C",
+        "D#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "C4",
+        "D#4",
+        "G4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "major",
+      "displayName": "Bb Major",
+      "symbol": "Bb",
+      "quality": "major",
+      "notes": [
+        "Bb",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "D4",
+        "F4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "minor",
+      "displayName": "Bb Minor",
+      "symbol": "Bbm",
+      "quality": "minor",
+      "notes": [
+        "Bb",
+        "C#",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C#4",
+        "F4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "diminished",
+      "displayName": "Bb Diminished",
+      "symbol": "Bbdim",
+      "quality": "diminished",
+      "notes": [
+        "Bb",
+        "C#",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C#4",
+        "E4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "augmented",
+      "displayName": "Bb Augmented",
+      "symbol": "Bbaug",
+      "quality": "augmented",
+      "notes": [
+        "Bb",
+        "D",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "D4",
+        "F#4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "major 7th",
+      "displayName": "Bb Major 7th",
+      "symbol": "Bbmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "Bb",
+        "D",
+        "F",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "D4",
+        "F4",
+        "A4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "minor 7th",
+      "displayName": "Bb Minor 7th",
+      "symbol": "Bbm7",
+      "quality": "minor 7th",
+      "notes": [
+        "Bb",
+        "C#",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C#4",
+        "F4",
+        "G#4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "dominant 7th",
+      "displayName": "Bb Dominant 7th",
+      "symbol": "Bb7",
+      "quality": "dominant 7th",
+      "notes": [
+        "Bb",
+        "D",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "D4",
+        "F4",
+        "G#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "diminished 7th",
+      "displayName": "Bb Diminished 7th",
+      "symbol": "Bbdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "Bb",
+        "C#",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C#4",
+        "E4",
+        "G4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "Bb",
+      "type": "half-diminished 7th",
+      "displayName": "Bb Half-Diminished 7th",
+      "symbol": "Bbm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "Bb",
+        "C#",
+        "E",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C#4",
+        "E4",
+        "G#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "root": "B",
+      "type": "major",
+      "displayName": "B Major",
+      "symbol": "B",
+      "quality": "major",
+      "notes": [
+        "B",
+        "D#",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D#4",
+        "F#4"
+      ],
+      "intervals": [
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "root": "B",
+      "type": "minor",
+      "displayName": "B Minor",
+      "symbol": "Bm",
+      "quality": "minor",
+      "notes": [
+        "B",
+        "D",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D4",
+        "F#4"
+      ],
+      "intervals": [
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root": "B",
+      "type": "diminished",
+      "displayName": "B Diminished",
+      "symbol": "Bdim",
+      "quality": "diminished",
+      "notes": [
+        "B",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D4",
+        "F4"
+      ],
+      "intervals": [
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "root": "B",
+      "type": "augmented",
+      "displayName": "B Augmented",
+      "symbol": "Baug",
+      "quality": "augmented",
+      "notes": [
+        "B",
+        "D#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D#4",
+        "G4"
+      ],
+      "intervals": [
+        4,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "root": "B",
+      "type": "major 7th",
+      "displayName": "B Major 7th",
+      "symbol": "Bmaj7",
+      "quality": "major 7th",
+      "notes": [
+        "B",
+        "D#",
+        "F#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D#4",
+        "F#4",
+        "A#4"
+      ],
+      "intervals": [
+        4,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "root": "B",
+      "type": "minor 7th",
+      "displayName": "B Minor 7th",
+      "symbol": "Bm7",
+      "quality": "minor 7th",
+      "notes": [
+        "B",
+        "D",
+        "F#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D4",
+        "F#4",
+        "A4"
+      ],
+      "intervals": [
+        3,
+        4,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "B",
+      "type": "dominant 7th",
+      "displayName": "B Dominant 7th",
+      "symbol": "B7",
+      "quality": "dominant 7th",
+      "notes": [
+        "B",
+        "D#",
+        "F#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D#4",
+        "F#4",
+        "A4"
+      ],
+      "intervals": [
+        4,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "root": "B",
+      "type": "diminished 7th",
+      "displayName": "B Diminished 7th",
+      "symbol": "Bdim7",
+      "quality": "diminished 7th",
+      "notes": [
+        "B",
+        "D",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D4",
+        "F4",
+        "G#4"
+      ],
+      "intervals": [
+        3,
+        3,
+        3
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "root": "B",
+      "type": "half-diminished 7th",
+      "displayName": "B Half-Diminished 7th",
+      "symbol": "Bm7b5",
+      "quality": "half-diminished 7th",
+      "notes": [
+        "B",
+        "D",
+        "F",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "D4",
+        "F4",
+        "A4"
+      ],
+      "intervals": [
+        3,
+        3,
+        4
+      ],
+      "semitonesFromRoot": [
+        0,
+        3,
+        6,
+        10
+      ]
+    }
+  ]
+}

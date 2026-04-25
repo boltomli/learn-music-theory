@@ -1,0 +1,8286 @@
+{
+  "generated": "2026-04-25T13:27:01.375388+00:00",
+  "count": 120,
+  "data": [
+    {
+      "tonic": "C",
+      "type": "major",
+      "displayName": "C Major",
+      "notes": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "minor",
+      "displayName": "C Natural Minor",
+      "notes": [
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "harmonic minor",
+      "displayName": "C Harmonic Minor",
+      "notes": [
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "B"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "ionian",
+      "displayName": "C Ionian",
+      "notes": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "dorian",
+      "displayName": "C Dorian",
+      "notes": [
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "A",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "phrygian",
+      "displayName": "C Phrygian",
+      "notes": [
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Db"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "lydian",
+      "displayName": "C Lydian",
+      "notes": [
+        "C",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F#"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "mixolydian",
+      "displayName": "C Mixolydian",
+      "notes": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "aeolian",
+      "displayName": "C Aeolian",
+      "notes": [
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "C",
+      "type": "locrian",
+      "displayName": "C Locrian",
+      "notes": [
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "C"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Db"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "major",
+      "displayName": "Db Major",
+      "notes": [
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "minor",
+      "displayName": "Db Natural Minor",
+      "notes": [
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "harmonic minor",
+      "displayName": "Db Harmonic Minor",
+      "notes": [
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "A4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "ionian",
+      "displayName": "Db Ionian",
+      "notes": [
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "dorian",
+      "displayName": "Db Dorian",
+      "notes": [
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "phrygian",
+      "displayName": "Db Phrygian",
+      "notes": [
+        "Db",
+        "D",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "D4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "lydian",
+      "displayName": "Db Lydian",
+      "notes": [
+        "Db",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "mixolydian",
+      "displayName": "Db Mixolydian",
+      "notes": [
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "aeolian",
+      "displayName": "Db Aeolian",
+      "notes": [
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "Db",
+      "type": "locrian",
+      "displayName": "Db Locrian",
+      "notes": [
+        "Db",
+        "D",
+        "E",
+        "Gb",
+        "G",
+        "A",
+        "B"
+      ],
+      "notesWithOctave": [
+        "Db4",
+        "D4",
+        "E4",
+        "Gb4",
+        "G4",
+        "A4",
+        "B4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Db"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "D"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "E"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "G"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "A"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "B"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "major",
+      "displayName": "D Major",
+      "notes": [
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C#"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "minor",
+      "displayName": "D Natural Minor",
+      "notes": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "harmonic minor",
+      "displayName": "D Harmonic Minor",
+      "notes": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "Db4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "ionian",
+      "displayName": "D Ionian",
+      "notes": [
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C#"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "dorian",
+      "displayName": "D Dorian",
+      "notes": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "phrygian",
+      "displayName": "D Phrygian",
+      "notes": [
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "lydian",
+      "displayName": "D Lydian",
+      "notes": [
+        "D",
+        "E",
+        "F#",
+        "G#",
+        "A",
+        "B",
+        "C#"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F#4",
+        "G#4",
+        "A4",
+        "B4",
+        "C#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G#"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C#"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "mixolydian",
+      "displayName": "D Mixolydian",
+      "notes": [
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "aeolian",
+      "displayName": "D Aeolian",
+      "notes": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "D",
+      "type": "locrian",
+      "displayName": "D Locrian",
+      "notes": [
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C"
+      ],
+      "notesWithOctave": [
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "D"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "F"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "G"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "C"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "major",
+      "displayName": "Eb Major",
+      "notes": [
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "minor",
+      "displayName": "Eb Natural Minor",
+      "notes": [
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "harmonic minor",
+      "displayName": "Eb Harmonic Minor",
+      "notes": [
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "ionian",
+      "displayName": "Eb Ionian",
+      "notes": [
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "dorian",
+      "displayName": "Eb Dorian",
+      "notes": [
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "C",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "phrygian",
+      "displayName": "Eb Phrygian",
+      "notes": [
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "lydian",
+      "displayName": "Eb Lydian",
+      "notes": [
+        "Eb",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "mixolydian",
+      "displayName": "Eb Mixolydian",
+      "notes": [
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "aeolian",
+      "displayName": "Eb Aeolian",
+      "notes": [
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "Eb",
+      "type": "locrian",
+      "displayName": "Eb Locrian",
+      "notes": [
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db"
+      ],
+      "notesWithOctave": [
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Eb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "E"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Ab"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "A"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "B"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Db"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "major",
+      "displayName": "E Major",
+      "notes": [
+        "E",
+        "F#",
+        "G#",
+        "A",
+        "B",
+        "C#",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G#4",
+        "A4",
+        "B4",
+        "C#4",
+        "D#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D#"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "minor",
+      "displayName": "E Natural Minor",
+      "notes": [
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "harmonic minor",
+      "displayName": "E Harmonic Minor",
+      "notes": [
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D#4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D#"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "ionian",
+      "displayName": "E Ionian",
+      "notes": [
+        "E",
+        "F#",
+        "G#",
+        "A",
+        "B",
+        "C#",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G#4",
+        "A4",
+        "B4",
+        "C#4",
+        "D#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D#"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "dorian",
+      "displayName": "E Dorian",
+      "notes": [
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C#4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "phrygian",
+      "displayName": "E Phrygian",
+      "notes": [
+        "E",
+        "F",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "lydian",
+      "displayName": "E Lydian",
+      "notes": [
+        "E",
+        "F#",
+        "G#",
+        "A#",
+        "B",
+        "C#",
+        "D#"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G#4",
+        "A#4",
+        "B4",
+        "C#4",
+        "D#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A#"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D#"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "mixolydian",
+      "displayName": "E Mixolydian",
+      "notes": [
+        "E",
+        "F#",
+        "G#",
+        "A",
+        "B",
+        "C#",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G#4",
+        "A4",
+        "B4",
+        "C#4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "aeolian",
+      "displayName": "E Aeolian",
+      "notes": [
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "E",
+      "type": "locrian",
+      "displayName": "E Locrian",
+      "notes": [
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D"
+      ],
+      "notesWithOctave": [
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "E"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "F"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "G"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "A"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "C"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "D"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "major",
+      "displayName": "F Major",
+      "notes": [
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "minor",
+      "displayName": "F Natural Minor",
+      "notes": [
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Db"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "harmonic minor",
+      "displayName": "F Harmonic Minor",
+      "notes": [
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "E"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Db"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "ionian",
+      "displayName": "F Ionian",
+      "notes": [
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "dorian",
+      "displayName": "F Dorian",
+      "notes": [
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "D",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "phrygian",
+      "displayName": "F Phrygian",
+      "notes": [
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Db"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "lydian",
+      "displayName": "F Lydian",
+      "notes": [
+        "F",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "mixolydian",
+      "displayName": "F Mixolydian",
+      "notes": [
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "aeolian",
+      "displayName": "F Aeolian",
+      "notes": [
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Db"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "F",
+      "type": "locrian",
+      "displayName": "F Locrian",
+      "notes": [
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb"
+      ],
+      "notesWithOctave": [
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "F"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Bb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "B"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Db"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Eb"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "major",
+      "displayName": "Gb Major",
+      "notes": [
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "minor",
+      "displayName": "Gb Natural Minor",
+      "notes": [
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "harmonic minor",
+      "displayName": "Gb Harmonic Minor",
+      "notes": [
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "D4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "ionian",
+      "displayName": "Gb Ionian",
+      "notes": [
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "dorian",
+      "displayName": "Gb Dorian",
+      "notes": [
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "Eb",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "phrygian",
+      "displayName": "Gb Phrygian",
+      "notes": [
+        "Gb",
+        "G",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "G4",
+        "A4",
+        "B4",
+        "Db4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "lydian",
+      "displayName": "Gb Lydian",
+      "notes": [
+        "Gb",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "mixolydian",
+      "displayName": "Gb Mixolydian",
+      "notes": [
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "aeolian",
+      "displayName": "Gb Aeolian",
+      "notes": [
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "Gb",
+      "type": "locrian",
+      "displayName": "Gb Locrian",
+      "notes": [
+        "Gb",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notesWithOctave": [
+        "Gb4",
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Gb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "G"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "A"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "B"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "C"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "D"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "E"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "major",
+      "displayName": "G Major",
+      "notes": [
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F#"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "minor",
+      "displayName": "G Natural Minor",
+      "notes": [
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "harmonic minor",
+      "displayName": "G Harmonic Minor",
+      "notes": [
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "Gb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "ionian",
+      "displayName": "G Ionian",
+      "notes": [
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F#"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "dorian",
+      "displayName": "G Dorian",
+      "notes": [
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "E4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "phrygian",
+      "displayName": "G Phrygian",
+      "notes": [
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "lydian",
+      "displayName": "G Lydian",
+      "notes": [
+        "G",
+        "A",
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C#"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F#"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "mixolydian",
+      "displayName": "G Mixolydian",
+      "notes": [
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "aeolian",
+      "displayName": "G Aeolian",
+      "notes": [
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "G",
+      "type": "locrian",
+      "displayName": "G Locrian",
+      "notes": [
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F"
+      ],
+      "notesWithOctave": [
+        "G4",
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "G"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Bb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "C"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Db"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "F"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "major",
+      "displayName": "Ab Major",
+      "notes": [
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "minor",
+      "displayName": "Ab Natural Minor",
+      "notes": [
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "harmonic minor",
+      "displayName": "Ab Harmonic Minor",
+      "notes": [
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "ionian",
+      "displayName": "Ab Ionian",
+      "notes": [
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "dorian",
+      "displayName": "Ab Dorian",
+      "notes": [
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "F",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "phrygian",
+      "displayName": "Ab Phrygian",
+      "notes": [
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "lydian",
+      "displayName": "Ab Lydian",
+      "notes": [
+        "Ab",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "mixolydian",
+      "displayName": "Ab Mixolydian",
+      "notes": [
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "aeolian",
+      "displayName": "Ab Aeolian",
+      "notes": [
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "Ab",
+      "type": "locrian",
+      "displayName": "Ab Locrian",
+      "notes": [
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "E",
+        "Gb"
+      ],
+      "notesWithOctave": [
+        "Ab4",
+        "A4",
+        "B4",
+        "Db4",
+        "D4",
+        "E4",
+        "Gb4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Ab"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "A"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "B"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Db"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "D"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "E"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Gb"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "major",
+      "displayName": "A Major",
+      "notes": [
+        "A",
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G#"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "minor",
+      "displayName": "A Natural Minor",
+      "notes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "harmonic minor",
+      "displayName": "A Harmonic Minor",
+      "notes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G#4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G#"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "ionian",
+      "displayName": "A Ionian",
+      "notes": [
+        "A",
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G#"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "dorian",
+      "displayName": "A Dorian",
+      "notes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "phrygian",
+      "displayName": "A Phrygian",
+      "notes": [
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "lydian",
+      "displayName": "A Lydian",
+      "notes": [
+        "A",
+        "B",
+        "C#",
+        "D#",
+        "E",
+        "F#",
+        "G#"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C#4",
+        "D#4",
+        "E4",
+        "F#4",
+        "G#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D#"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G#"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "mixolydian",
+      "displayName": "A Mixolydian",
+      "notes": [
+        "A",
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "aeolian",
+      "displayName": "A Aeolian",
+      "notes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "A",
+      "type": "locrian",
+      "displayName": "A Locrian",
+      "notes": [
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G"
+      ],
+      "notesWithOctave": [
+        "A4",
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "A"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "C"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "D"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "F"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "G"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "major",
+      "displayName": "Bb Major",
+      "notes": [
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "minor",
+      "displayName": "Bb Natural Minor",
+      "notes": [
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "harmonic minor",
+      "displayName": "Bb Harmonic Minor",
+      "notes": [
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "ionian",
+      "displayName": "Bb Ionian",
+      "notes": [
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "dorian",
+      "displayName": "Bb Dorian",
+      "notes": [
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "G",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "phrygian",
+      "displayName": "Bb Phrygian",
+      "notes": [
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "lydian",
+      "displayName": "Bb Lydian",
+      "notes": [
+        "Bb",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "mixolydian",
+      "displayName": "Bb Mixolydian",
+      "notes": [
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Ab4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "aeolian",
+      "displayName": "Bb Aeolian",
+      "notes": [
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "C4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "Bb",
+      "type": "locrian",
+      "displayName": "Bb Locrian",
+      "notes": [
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab"
+      ],
+      "notesWithOctave": [
+        "Bb4",
+        "B4",
+        "Db4",
+        "Eb4",
+        "E4",
+        "Gb4",
+        "Ab4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "Bb"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "B"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Db"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "Eb"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "E"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Gb"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Ab"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "major",
+      "displayName": "B Major",
+      "notes": [
+        "B",
+        "C#",
+        "D#",
+        "E",
+        "F#",
+        "G#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D#4",
+        "E4",
+        "F#4",
+        "G#4",
+        "A#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A#"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "minor",
+      "displayName": "B Natural Minor",
+      "notes": [
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "harmonic minor",
+      "displayName": "B Harmonic Minor",
+      "notes": [
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A#4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A#"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "ionian",
+      "displayName": "B Ionian",
+      "notes": [
+        "B",
+        "C#",
+        "D#",
+        "E",
+        "F#",
+        "G#",
+        "A#"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D#4",
+        "E4",
+        "F#4",
+        "G#4",
+        "A#4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A#"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "dorian",
+      "displayName": "B Dorian",
+      "notes": [
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G#4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "phrygian",
+      "displayName": "B Phrygian",
+      "notes": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "lydian",
+      "displayName": "B Lydian",
+      "notes": [
+        "B",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "Db4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "Ab4",
+        "Bb4"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "Db"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "Eb"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "F"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "Gb"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "Ab"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "Bb"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "mixolydian",
+      "displayName": "B Mixolydian",
+      "notes": [
+        "B",
+        "C#",
+        "D#",
+        "E",
+        "F#",
+        "G#",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D#4",
+        "E4",
+        "F#4",
+        "G#4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D#"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G#"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "aeolian",
+      "displayName": "B Aeolian",
+      "notes": [
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C#4",
+        "D4",
+        "E4",
+        "F#4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C#"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F#"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    },
+    {
+      "tonic": "B",
+      "type": "locrian",
+      "displayName": "B Locrian",
+      "notes": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A"
+      ],
+      "notesWithOctave": [
+        "B4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4"
+      ],
+      "pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "degrees": [
+        {
+          "degree": 1,
+          "name": "Tonic",
+          "note": "B"
+        },
+        {
+          "degree": 2,
+          "name": "Supertonic",
+          "note": "C"
+        },
+        {
+          "degree": 3,
+          "name": "Mediant",
+          "note": "D"
+        },
+        {
+          "degree": 4,
+          "name": "Subdominant",
+          "note": "E"
+        },
+        {
+          "degree": 5,
+          "name": "Dominant",
+          "note": "F"
+        },
+        {
+          "degree": 6,
+          "name": "Submediant",
+          "note": "G"
+        },
+        {
+          "degree": 7,
+          "name": "Leading Tone",
+          "note": "A"
+        }
+      ]
+    }
+  ]
+}

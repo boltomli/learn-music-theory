@@ -1,0 +1,4970 @@
+{
+  "generated": "2026-04-25T13:27:01.375388+00:00",
+  "count": 24,
+  "data": [
+    {
+      "tonic": "C",
+      "mode": "major",
+      "name": "C Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 0,
+        "accidentals": []
+      },
+      "notes": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        },
+        {
+          "degree": "ii",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        },
+        {
+          "degree": "V",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        },
+        {
+          "degree": "vi",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "B",
+          "quality": "diminished",
+          "fullName": "B diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "C",
+          "quality": "major 7th",
+          "fullName": "C major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "F",
+          "quality": "major 7th",
+          "fullName": "F major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "G",
+          "quality": "dominant 7th",
+          "fullName": "G dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "B",
+          "quality": "half-diminished 7th",
+          "fullName": "B half-diminished 7th"
+        }
+      ],
+      "relative": "A minor",
+      "parallel": "C minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "C",
+            "F",
+            "G",
+            "C"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "C",
+            "G",
+            "A",
+            "F"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "C",
+            "A",
+            "F",
+            "G"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "C",
+            "F",
+            "A",
+            "G"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "A",
+            "F",
+            "C",
+            "G"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "F",
+            "F",
+            "C",
+            "C",
+            "G",
+            "F",
+            "C",
+            "G"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "D",
+            "G",
+            "C"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "C",
+            "A",
+            "D",
+            "G"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "C",
+            "G",
+            "A",
+            "E",
+            "F",
+            "C",
+            "F",
+            "G"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "C",
+      "mode": "minor",
+      "name": "C Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 3,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab"
+        ]
+      },
+      "notes": [
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "D",
+          "quality": "diminished",
+          "fullName": "D diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        },
+        {
+          "degree": "iv",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "v",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        },
+        {
+          "degree": "VII",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "D",
+          "quality": "half-diminished 7th",
+          "fullName": "D half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "Eb",
+          "quality": "major 7th",
+          "fullName": "Eb major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "Ab",
+          "quality": "major 7th",
+          "fullName": "Ab major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "Bb",
+          "quality": "dominant 7th",
+          "fullName": "Bb dominant 7th"
+        }
+      ],
+      "relative": "Eb major",
+      "parallel": "C major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "C",
+            "F",
+            "G",
+            "C"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "C",
+            "G",
+            "Ab",
+            "F"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "C",
+            "Ab",
+            "F",
+            "G"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "C",
+            "F",
+            "Ab",
+            "G"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Ab",
+            "F",
+            "C",
+            "G"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "C",
+            "C",
+            "C",
+            "C",
+            "F",
+            "F",
+            "C",
+            "C",
+            "G",
+            "F",
+            "C",
+            "G"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "D",
+            "G",
+            "C"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "C",
+            "Ab",
+            "D",
+            "G"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "C",
+            "G",
+            "Ab",
+            "Eb",
+            "F",
+            "C",
+            "F",
+            "G"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Db",
+      "mode": "major",
+      "name": "Db Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 5,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "C"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        },
+        {
+          "degree": "ii",
+          "chord": "Eb",
+          "quality": "minor",
+          "fullName": "Eb minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "Gb",
+          "quality": "major",
+          "fullName": "Gb major"
+        },
+        {
+          "degree": "V",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        },
+        {
+          "degree": "vi",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "C",
+          "quality": "diminished",
+          "fullName": "C diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "Db",
+          "quality": "major 7th",
+          "fullName": "Db major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "Eb",
+          "quality": "minor 7th",
+          "fullName": "Eb minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "Gb",
+          "quality": "major 7th",
+          "fullName": "Gb major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "Ab",
+          "quality": "dominant 7th",
+          "fullName": "Ab dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "C",
+          "quality": "half-diminished 7th",
+          "fullName": "C half-diminished 7th"
+        }
+      ],
+      "relative": "Bb minor",
+      "parallel": "Db minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Db",
+            "Gb",
+            "Ab",
+            "Db"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Db",
+            "Ab",
+            "Bb",
+            "Gb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Db",
+            "Bb",
+            "Gb",
+            "Ab"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Db",
+            "Gb",
+            "Bb",
+            "Ab"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Bb",
+            "Gb",
+            "Db",
+            "Ab"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Db",
+            "Db",
+            "Db",
+            "Db",
+            "Gb",
+            "Gb",
+            "Db",
+            "Db",
+            "Ab",
+            "Gb",
+            "Db",
+            "Ab"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "Db"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Db",
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Db",
+            "Ab",
+            "Bb",
+            "F",
+            "Gb",
+            "Db",
+            "Gb",
+            "Ab"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Db",
+      "mode": "minor",
+      "name": "Db Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 4,
+        "accidentals": [
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Db",
+        "Eb",
+        "E",
+        "Gb",
+        "Ab",
+        "A",
+        "B"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "Db",
+          "quality": "minor",
+          "fullName": "Db minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Eb",
+          "quality": "diminished",
+          "fullName": "Eb diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        },
+        {
+          "degree": "iv",
+          "chord": "Gb",
+          "quality": "minor",
+          "fullName": "Gb minor"
+        },
+        {
+          "degree": "v",
+          "chord": "Ab",
+          "quality": "minor",
+          "fullName": "Ab minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        },
+        {
+          "degree": "VII",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "Db",
+          "quality": "minor 7th",
+          "fullName": "Db minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Eb",
+          "quality": "half-diminished 7th",
+          "fullName": "Eb half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "E",
+          "quality": "major 7th",
+          "fullName": "E major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "Gb",
+          "quality": "minor 7th",
+          "fullName": "Gb minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "Ab",
+          "quality": "minor 7th",
+          "fullName": "Ab minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "A",
+          "quality": "major 7th",
+          "fullName": "A major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "B",
+          "quality": "dominant 7th",
+          "fullName": "B dominant 7th"
+        }
+      ],
+      "relative": "E major",
+      "parallel": "Db major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Db",
+            "Gb",
+            "Ab",
+            "Db"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Db",
+            "Ab",
+            "A",
+            "Gb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Db",
+            "A",
+            "Gb",
+            "Ab"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Db",
+            "Gb",
+            "A",
+            "Ab"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "A",
+            "Gb",
+            "Db",
+            "Ab"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Db",
+            "Db",
+            "Db",
+            "Db",
+            "Gb",
+            "Gb",
+            "Db",
+            "Db",
+            "Ab",
+            "Gb",
+            "Db",
+            "Ab"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "Db"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Db",
+            "A",
+            "Eb",
+            "Ab"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Db",
+            "Ab",
+            "A",
+            "E",
+            "Gb",
+            "Db",
+            "Gb",
+            "Ab"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "D",
+      "mode": "major",
+      "name": "D Major",
+      "signature": {
+        "sharps": 2,
+        "flats": 0,
+        "accidentals": [
+          "F#",
+          "C#"
+        ]
+      },
+      "notes": [
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C#"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        },
+        {
+          "degree": "ii",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "F#",
+          "quality": "minor",
+          "fullName": "F# minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        },
+        {
+          "degree": "V",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        },
+        {
+          "degree": "vi",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "C#",
+          "quality": "diminished",
+          "fullName": "C# diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "D",
+          "quality": "major 7th",
+          "fullName": "D major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "F#",
+          "quality": "minor 7th",
+          "fullName": "F# minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "G",
+          "quality": "major 7th",
+          "fullName": "G major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "A",
+          "quality": "dominant 7th",
+          "fullName": "A dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "C#",
+          "quality": "half-diminished 7th",
+          "fullName": "C# half-diminished 7th"
+        }
+      ],
+      "relative": "B minor",
+      "parallel": "D minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "D",
+            "G",
+            "A",
+            "D"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "D",
+            "A",
+            "B",
+            "G"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "D",
+            "B",
+            "G",
+            "A"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "D",
+            "G",
+            "B",
+            "A"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "B",
+            "G",
+            "D",
+            "A"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "G",
+            "G",
+            "D",
+            "D",
+            "A",
+            "G",
+            "D",
+            "A"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "E",
+            "A",
+            "D"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "D",
+            "B",
+            "E",
+            "A"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "D",
+            "A",
+            "B",
+            "F#",
+            "G",
+            "D",
+            "G",
+            "A"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "D",
+      "mode": "minor",
+      "name": "D Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 1,
+        "accidentals": [
+          "Bb"
+        ]
+      },
+      "notes": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "E",
+          "quality": "diminished",
+          "fullName": "E diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        },
+        {
+          "degree": "iv",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "v",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        },
+        {
+          "degree": "VII",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "E",
+          "quality": "half-diminished 7th",
+          "fullName": "E half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "F",
+          "quality": "major 7th",
+          "fullName": "F major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "Bb",
+          "quality": "major 7th",
+          "fullName": "Bb major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "C",
+          "quality": "dominant 7th",
+          "fullName": "C dominant 7th"
+        }
+      ],
+      "relative": "F major",
+      "parallel": "D major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "D",
+            "G",
+            "A",
+            "D"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "D",
+            "A",
+            "Bb",
+            "G"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "D",
+            "Bb",
+            "G",
+            "A"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "D",
+            "G",
+            "Bb",
+            "A"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Bb",
+            "G",
+            "D",
+            "A"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "G",
+            "G",
+            "D",
+            "D",
+            "A",
+            "G",
+            "D",
+            "A"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "E",
+            "A",
+            "D"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "D",
+            "Bb",
+            "E",
+            "A"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "D",
+            "A",
+            "Bb",
+            "F",
+            "G",
+            "D",
+            "G",
+            "A"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Eb",
+      "mode": "major",
+      "name": "Eb Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 3,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab"
+        ]
+      },
+      "notes": [
+        "Eb",
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "D"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        },
+        {
+          "degree": "ii",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        },
+        {
+          "degree": "V",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        },
+        {
+          "degree": "vi",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "D",
+          "quality": "diminished",
+          "fullName": "D diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "Eb",
+          "quality": "major 7th",
+          "fullName": "Eb major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "Ab",
+          "quality": "major 7th",
+          "fullName": "Ab major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "Bb",
+          "quality": "dominant 7th",
+          "fullName": "Bb dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "D",
+          "quality": "half-diminished 7th",
+          "fullName": "D half-diminished 7th"
+        }
+      ],
+      "relative": "C minor",
+      "parallel": "Eb minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "Bb",
+            "Eb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Eb",
+            "Bb",
+            "C",
+            "Ab"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Eb",
+            "C",
+            "Ab",
+            "Bb"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "C",
+            "Bb"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "C",
+            "Ab",
+            "Eb",
+            "Bb"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Eb",
+            "Eb",
+            "Eb",
+            "Eb",
+            "Ab",
+            "Ab",
+            "Eb",
+            "Eb",
+            "Bb",
+            "Ab",
+            "Eb",
+            "Bb"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "F",
+            "Bb",
+            "Eb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Eb",
+            "C",
+            "F",
+            "Bb"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Eb",
+            "Bb",
+            "C",
+            "G",
+            "Ab",
+            "Eb",
+            "Ab",
+            "Bb"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Eb",
+      "mode": "minor",
+      "name": "Eb Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 5,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Eb",
+        "F",
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "Eb",
+          "quality": "minor",
+          "fullName": "Eb minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "F",
+          "quality": "diminished",
+          "fullName": "F diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "Gb",
+          "quality": "major",
+          "fullName": "Gb major"
+        },
+        {
+          "degree": "iv",
+          "chord": "Ab",
+          "quality": "minor",
+          "fullName": "Ab minor"
+        },
+        {
+          "degree": "v",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        },
+        {
+          "degree": "VII",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "Eb",
+          "quality": "minor 7th",
+          "fullName": "Eb minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "F",
+          "quality": "half-diminished 7th",
+          "fullName": "F half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "Gb",
+          "quality": "major 7th",
+          "fullName": "Gb major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "Ab",
+          "quality": "minor 7th",
+          "fullName": "Ab minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "B",
+          "quality": "major 7th",
+          "fullName": "B major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "Db",
+          "quality": "dominant 7th",
+          "fullName": "Db dominant 7th"
+        }
+      ],
+      "relative": "Gb major",
+      "parallel": "Eb major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "Bb",
+            "Eb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Eb",
+            "Bb",
+            "B",
+            "Ab"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Eb",
+            "B",
+            "Ab",
+            "Bb"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Eb",
+            "Ab",
+            "B",
+            "Bb"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "B",
+            "Ab",
+            "Eb",
+            "Bb"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Eb",
+            "Eb",
+            "Eb",
+            "Eb",
+            "Ab",
+            "Ab",
+            "Eb",
+            "Eb",
+            "Bb",
+            "Ab",
+            "Eb",
+            "Bb"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "F",
+            "Bb",
+            "Eb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Eb",
+            "B",
+            "F",
+            "Bb"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Eb",
+            "Bb",
+            "B",
+            "Gb",
+            "Ab",
+            "Eb",
+            "Ab",
+            "Bb"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "E",
+      "mode": "major",
+      "name": "E Major",
+      "signature": {
+        "sharps": 4,
+        "flats": 0,
+        "accidentals": [
+          "F#",
+          "C#",
+          "G#",
+          "D#"
+        ]
+      },
+      "notes": [
+        "E",
+        "F#",
+        "G#",
+        "A",
+        "B",
+        "C#",
+        "D#"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        },
+        {
+          "degree": "ii",
+          "chord": "F#",
+          "quality": "minor",
+          "fullName": "F# minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "G#",
+          "quality": "minor",
+          "fullName": "G# minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        },
+        {
+          "degree": "V",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        },
+        {
+          "degree": "vi",
+          "chord": "C#",
+          "quality": "minor",
+          "fullName": "C# minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "D#",
+          "quality": "diminished",
+          "fullName": "D# diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "E",
+          "quality": "major 7th",
+          "fullName": "E major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "F#",
+          "quality": "minor 7th",
+          "fullName": "F# minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "G#",
+          "quality": "minor 7th",
+          "fullName": "G# minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "A",
+          "quality": "major 7th",
+          "fullName": "A major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "B",
+          "quality": "dominant 7th",
+          "fullName": "B dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "C#",
+          "quality": "minor 7th",
+          "fullName": "C# minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "D#",
+          "quality": "half-diminished 7th",
+          "fullName": "D# half-diminished 7th"
+        }
+      ],
+      "relative": "C# minor",
+      "parallel": "E minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "E",
+            "A",
+            "B",
+            "E"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "E",
+            "B",
+            "C#",
+            "A"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "E",
+            "C#",
+            "A",
+            "B"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "E",
+            "A",
+            "C#",
+            "B"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "C#",
+            "A",
+            "E",
+            "B"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "A",
+            "A",
+            "E",
+            "E",
+            "B",
+            "A",
+            "E",
+            "B"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "F#",
+            "B",
+            "E"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "E",
+            "C#",
+            "F#",
+            "B"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "E",
+            "B",
+            "C#",
+            "G#",
+            "A",
+            "E",
+            "A",
+            "B"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "E",
+      "mode": "minor",
+      "name": "E Minor",
+      "signature": {
+        "sharps": 1,
+        "flats": 0,
+        "accidentals": [
+          "F#"
+        ]
+      },
+      "notes": [
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "F#",
+          "quality": "diminished",
+          "fullName": "F# diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        },
+        {
+          "degree": "iv",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "v",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        },
+        {
+          "degree": "VII",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "F#",
+          "quality": "half-diminished 7th",
+          "fullName": "F# half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "G",
+          "quality": "major 7th",
+          "fullName": "G major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "C",
+          "quality": "major 7th",
+          "fullName": "C major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "D",
+          "quality": "dominant 7th",
+          "fullName": "D dominant 7th"
+        }
+      ],
+      "relative": "G major",
+      "parallel": "E major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "E",
+            "A",
+            "B",
+            "E"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "E",
+            "B",
+            "C",
+            "A"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "E",
+            "C",
+            "A",
+            "B"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "E",
+            "A",
+            "C",
+            "B"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "C",
+            "A",
+            "E",
+            "B"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "A",
+            "A",
+            "E",
+            "E",
+            "B",
+            "A",
+            "E",
+            "B"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "F#",
+            "B",
+            "E"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "E",
+            "C",
+            "F#",
+            "B"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "E",
+            "B",
+            "C",
+            "G",
+            "A",
+            "E",
+            "A",
+            "B"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "F",
+      "mode": "major",
+      "name": "F Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 1,
+        "accidentals": [
+          "Bb"
+        ]
+      },
+      "notes": [
+        "F",
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "E"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        },
+        {
+          "degree": "ii",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        },
+        {
+          "degree": "V",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        },
+        {
+          "degree": "vi",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "E",
+          "quality": "diminished",
+          "fullName": "E diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "F",
+          "quality": "major 7th",
+          "fullName": "F major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "Bb",
+          "quality": "major 7th",
+          "fullName": "Bb major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "C",
+          "quality": "dominant 7th",
+          "fullName": "C dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "E",
+          "quality": "half-diminished 7th",
+          "fullName": "E half-diminished 7th"
+        }
+      ],
+      "relative": "D minor",
+      "parallel": "F minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "F",
+            "Bb",
+            "C",
+            "F"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "F",
+            "C",
+            "D",
+            "Bb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "F",
+            "D",
+            "Bb",
+            "C"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "F",
+            "Bb",
+            "D",
+            "C"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "D",
+            "Bb",
+            "F",
+            "C"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "F",
+            "F",
+            "F",
+            "F",
+            "Bb",
+            "Bb",
+            "F",
+            "F",
+            "C",
+            "Bb",
+            "F",
+            "C"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "G",
+            "C",
+            "F"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "F",
+            "D",
+            "G",
+            "C"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "F",
+            "C",
+            "D",
+            "A",
+            "Bb",
+            "F",
+            "Bb",
+            "C"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "F",
+      "mode": "minor",
+      "name": "F Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 4,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db"
+        ]
+      },
+      "notes": [
+        "F",
+        "G",
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "G",
+          "quality": "diminished",
+          "fullName": "G diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        },
+        {
+          "degree": "iv",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "v",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        },
+        {
+          "degree": "VII",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "G",
+          "quality": "half-diminished 7th",
+          "fullName": "G half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "Ab",
+          "quality": "major 7th",
+          "fullName": "Ab major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "Db",
+          "quality": "major 7th",
+          "fullName": "Db major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "Eb",
+          "quality": "dominant 7th",
+          "fullName": "Eb dominant 7th"
+        }
+      ],
+      "relative": "Ab major",
+      "parallel": "F major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "F",
+            "Bb",
+            "C",
+            "F"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "F",
+            "C",
+            "Db",
+            "Bb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "F",
+            "Db",
+            "Bb",
+            "C"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "F",
+            "Bb",
+            "Db",
+            "C"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Db",
+            "Bb",
+            "F",
+            "C"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "F",
+            "F",
+            "F",
+            "F",
+            "Bb",
+            "Bb",
+            "F",
+            "F",
+            "C",
+            "Bb",
+            "F",
+            "C"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "G",
+            "C",
+            "F"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "F",
+            "Db",
+            "G",
+            "C"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "F",
+            "C",
+            "Db",
+            "Ab",
+            "Bb",
+            "F",
+            "Bb",
+            "C"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Gb",
+      "mode": "major",
+      "name": "Gb Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 5,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Gb",
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "F"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "Gb",
+          "quality": "major",
+          "fullName": "Gb major"
+        },
+        {
+          "degree": "ii",
+          "chord": "Ab",
+          "quality": "minor",
+          "fullName": "Ab minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        },
+        {
+          "degree": "V",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        },
+        {
+          "degree": "vi",
+          "chord": "Eb",
+          "quality": "minor",
+          "fullName": "Eb minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "F",
+          "quality": "diminished",
+          "fullName": "F diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "Gb",
+          "quality": "major 7th",
+          "fullName": "Gb major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "Ab",
+          "quality": "minor 7th",
+          "fullName": "Ab minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "B",
+          "quality": "major 7th",
+          "fullName": "B major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "Db",
+          "quality": "dominant 7th",
+          "fullName": "Db dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "Eb",
+          "quality": "minor 7th",
+          "fullName": "Eb minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "F",
+          "quality": "half-diminished 7th",
+          "fullName": "F half-diminished 7th"
+        }
+      ],
+      "relative": "Eb minor",
+      "parallel": "Gb minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Gb",
+            "B",
+            "Db",
+            "Gb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Gb",
+            "Db",
+            "Eb",
+            "B"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Gb",
+            "Eb",
+            "B",
+            "Db"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Gb",
+            "B",
+            "Eb",
+            "Db"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Eb",
+            "B",
+            "Gb",
+            "Db"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Gb",
+            "Gb",
+            "Gb",
+            "Gb",
+            "B",
+            "B",
+            "Gb",
+            "Gb",
+            "Db",
+            "B",
+            "Gb",
+            "Db"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Ab",
+            "Db",
+            "Gb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Gb",
+            "Eb",
+            "Ab",
+            "Db"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Gb",
+            "Db",
+            "Eb",
+            "Bb",
+            "B",
+            "Gb",
+            "B",
+            "Db"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Gb",
+      "mode": "minor",
+      "name": "Gb Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 3,
+        "accidentals": [
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Gb",
+        "Ab",
+        "A",
+        "B",
+        "Db",
+        "D",
+        "E"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "Gb",
+          "quality": "minor",
+          "fullName": "Gb minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Ab",
+          "quality": "diminished",
+          "fullName": "Ab diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        },
+        {
+          "degree": "iv",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "v",
+          "chord": "Db",
+          "quality": "minor",
+          "fullName": "Db minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        },
+        {
+          "degree": "VII",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "Gb",
+          "quality": "minor 7th",
+          "fullName": "Gb minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Ab",
+          "quality": "half-diminished 7th",
+          "fullName": "Ab half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "A",
+          "quality": "major 7th",
+          "fullName": "A major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "Db",
+          "quality": "minor 7th",
+          "fullName": "Db minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "D",
+          "quality": "major 7th",
+          "fullName": "D major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "E",
+          "quality": "dominant 7th",
+          "fullName": "E dominant 7th"
+        }
+      ],
+      "relative": "A major",
+      "parallel": "Gb major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Gb",
+            "B",
+            "Db",
+            "Gb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Gb",
+            "Db",
+            "D",
+            "B"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Gb",
+            "D",
+            "B",
+            "Db"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Gb",
+            "B",
+            "D",
+            "Db"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "D",
+            "B",
+            "Gb",
+            "Db"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Gb",
+            "Gb",
+            "Gb",
+            "Gb",
+            "B",
+            "B",
+            "Gb",
+            "Gb",
+            "Db",
+            "B",
+            "Gb",
+            "Db"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Ab",
+            "Db",
+            "Gb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Gb",
+            "D",
+            "Ab",
+            "Db"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Gb",
+            "Db",
+            "D",
+            "A",
+            "B",
+            "Gb",
+            "B",
+            "Db"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "G",
+      "mode": "major",
+      "name": "G Major",
+      "signature": {
+        "sharps": 1,
+        "flats": 0,
+        "accidentals": [
+          "F#"
+        ]
+      },
+      "notes": [
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F#"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        },
+        {
+          "degree": "ii",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        },
+        {
+          "degree": "V",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        },
+        {
+          "degree": "vi",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "F#",
+          "quality": "diminished",
+          "fullName": "F# diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "G",
+          "quality": "major 7th",
+          "fullName": "G major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "C",
+          "quality": "major 7th",
+          "fullName": "C major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "D",
+          "quality": "dominant 7th",
+          "fullName": "D dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "F#",
+          "quality": "half-diminished 7th",
+          "fullName": "F# half-diminished 7th"
+        }
+      ],
+      "relative": "E minor",
+      "parallel": "G minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "G",
+            "C",
+            "D",
+            "G"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "G",
+            "D",
+            "E",
+            "C"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "G",
+            "E",
+            "C",
+            "D"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "G",
+            "C",
+            "E",
+            "D"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "E",
+            "C",
+            "G",
+            "D"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "G",
+            "G",
+            "G",
+            "G",
+            "C",
+            "C",
+            "G",
+            "G",
+            "D",
+            "C",
+            "G",
+            "D"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "A",
+            "D",
+            "G"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "G",
+            "E",
+            "A",
+            "D"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "G",
+            "D",
+            "E",
+            "B",
+            "C",
+            "G",
+            "C",
+            "D"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "G",
+      "mode": "minor",
+      "name": "G Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 2,
+        "accidentals": [
+          "Bb",
+          "Eb"
+        ]
+      },
+      "notes": [
+        "G",
+        "A",
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "A",
+          "quality": "diminished",
+          "fullName": "A diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        },
+        {
+          "degree": "iv",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "v",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        },
+        {
+          "degree": "VII",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "A",
+          "quality": "half-diminished 7th",
+          "fullName": "A half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "Bb",
+          "quality": "major 7th",
+          "fullName": "Bb major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "Eb",
+          "quality": "major 7th",
+          "fullName": "Eb major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "F",
+          "quality": "dominant 7th",
+          "fullName": "F dominant 7th"
+        }
+      ],
+      "relative": "Bb major",
+      "parallel": "G major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "G",
+            "C",
+            "D",
+            "G"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "G",
+            "D",
+            "Eb",
+            "C"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "G",
+            "Eb",
+            "C",
+            "D"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "G",
+            "C",
+            "Eb",
+            "D"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Eb",
+            "C",
+            "G",
+            "D"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "G",
+            "G",
+            "G",
+            "G",
+            "C",
+            "C",
+            "G",
+            "G",
+            "D",
+            "C",
+            "G",
+            "D"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "A",
+            "D",
+            "G"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "G",
+            "Eb",
+            "A",
+            "D"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "G",
+            "D",
+            "Eb",
+            "Bb",
+            "C",
+            "G",
+            "C",
+            "D"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Ab",
+      "mode": "major",
+      "name": "Ab Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 4,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db"
+        ]
+      },
+      "notes": [
+        "Ab",
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "G"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        },
+        {
+          "degree": "ii",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        },
+        {
+          "degree": "V",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        },
+        {
+          "degree": "vi",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "G",
+          "quality": "diminished",
+          "fullName": "G diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "Ab",
+          "quality": "major 7th",
+          "fullName": "Ab major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "Db",
+          "quality": "major 7th",
+          "fullName": "Db major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "Eb",
+          "quality": "dominant 7th",
+          "fullName": "Eb dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "G",
+          "quality": "half-diminished 7th",
+          "fullName": "G half-diminished 7th"
+        }
+      ],
+      "relative": "F minor",
+      "parallel": "Ab minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Ab",
+            "Db",
+            "Eb",
+            "Ab"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Ab",
+            "Eb",
+            "F",
+            "Db"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Ab",
+            "F",
+            "Db",
+            "Eb"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Ab",
+            "Db",
+            "F",
+            "Eb"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "F",
+            "Db",
+            "Ab",
+            "Eb"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Ab",
+            "Ab",
+            "Ab",
+            "Ab",
+            "Db",
+            "Db",
+            "Ab",
+            "Ab",
+            "Eb",
+            "Db",
+            "Ab",
+            "Eb"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Ab",
+            "F",
+            "Bb",
+            "Eb"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Ab",
+            "Eb",
+            "F",
+            "C",
+            "Db",
+            "Ab",
+            "Db",
+            "Eb"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Ab",
+      "mode": "minor",
+      "name": "Ab Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 5,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Ab",
+        "Bb",
+        "B",
+        "Db",
+        "Eb",
+        "E",
+        "Gb"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "Ab",
+          "quality": "minor",
+          "fullName": "Ab minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Bb",
+          "quality": "diminished",
+          "fullName": "Bb diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        },
+        {
+          "degree": "iv",
+          "chord": "Db",
+          "quality": "minor",
+          "fullName": "Db minor"
+        },
+        {
+          "degree": "v",
+          "chord": "Eb",
+          "quality": "minor",
+          "fullName": "Eb minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        },
+        {
+          "degree": "VII",
+          "chord": "Gb",
+          "quality": "major",
+          "fullName": "Gb major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "Ab",
+          "quality": "minor 7th",
+          "fullName": "Ab minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "Bb",
+          "quality": "half-diminished 7th",
+          "fullName": "Bb half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "B",
+          "quality": "major 7th",
+          "fullName": "B major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "Db",
+          "quality": "minor 7th",
+          "fullName": "Db minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "Eb",
+          "quality": "minor 7th",
+          "fullName": "Eb minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "E",
+          "quality": "major 7th",
+          "fullName": "E major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "Gb",
+          "quality": "dominant 7th",
+          "fullName": "Gb dominant 7th"
+        }
+      ],
+      "relative": "B major",
+      "parallel": "Ab major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Ab",
+            "Db",
+            "Eb",
+            "Ab"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Ab",
+            "Eb",
+            "E",
+            "Db"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Ab",
+            "E",
+            "Db",
+            "Eb"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Ab",
+            "Db",
+            "E",
+            "Eb"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "E",
+            "Db",
+            "Ab",
+            "Eb"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Ab",
+            "Ab",
+            "Ab",
+            "Ab",
+            "Db",
+            "Db",
+            "Ab",
+            "Ab",
+            "Eb",
+            "Db",
+            "Ab",
+            "Eb"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Ab",
+            "E",
+            "Bb",
+            "Eb"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Ab",
+            "Eb",
+            "E",
+            "B",
+            "Db",
+            "Ab",
+            "Db",
+            "Eb"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "A",
+      "mode": "major",
+      "name": "A Major",
+      "signature": {
+        "sharps": 3,
+        "flats": 0,
+        "accidentals": [
+          "F#",
+          "C#",
+          "G#"
+        ]
+      },
+      "notes": [
+        "A",
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G#"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        },
+        {
+          "degree": "ii",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "C#",
+          "quality": "minor",
+          "fullName": "C# minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        },
+        {
+          "degree": "V",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        },
+        {
+          "degree": "vi",
+          "chord": "F#",
+          "quality": "minor",
+          "fullName": "F# minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "G#",
+          "quality": "diminished",
+          "fullName": "G# diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "A",
+          "quality": "major 7th",
+          "fullName": "A major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "C#",
+          "quality": "minor 7th",
+          "fullName": "C# minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "D",
+          "quality": "major 7th",
+          "fullName": "D major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "E",
+          "quality": "dominant 7th",
+          "fullName": "E dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "F#",
+          "quality": "minor 7th",
+          "fullName": "F# minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "G#",
+          "quality": "half-diminished 7th",
+          "fullName": "G# half-diminished 7th"
+        }
+      ],
+      "relative": "F# minor",
+      "parallel": "A minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "A",
+            "D",
+            "E",
+            "A"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "A",
+            "E",
+            "F#",
+            "D"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "A",
+            "F#",
+            "D",
+            "E"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "A",
+            "D",
+            "F#",
+            "E"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "F#",
+            "D",
+            "A",
+            "E"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "D",
+            "D",
+            "A",
+            "A",
+            "E",
+            "D",
+            "A",
+            "E"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "B",
+            "E",
+            "A"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "A",
+            "F#",
+            "B",
+            "E"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "A",
+            "E",
+            "F#",
+            "C#",
+            "D",
+            "A",
+            "D",
+            "E"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "A",
+      "mode": "minor",
+      "name": "A Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 0,
+        "accidentals": []
+      },
+      "notes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "A",
+          "quality": "minor",
+          "fullName": "A minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "B",
+          "quality": "diminished",
+          "fullName": "B diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "C",
+          "quality": "major",
+          "fullName": "C major"
+        },
+        {
+          "degree": "iv",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "v",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        },
+        {
+          "degree": "VII",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "A",
+          "quality": "minor 7th",
+          "fullName": "A minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "B",
+          "quality": "half-diminished 7th",
+          "fullName": "B half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "C",
+          "quality": "major 7th",
+          "fullName": "C major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "F",
+          "quality": "major 7th",
+          "fullName": "F major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "G",
+          "quality": "dominant 7th",
+          "fullName": "G dominant 7th"
+        }
+      ],
+      "relative": "C major",
+      "parallel": "A major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "A",
+            "D",
+            "E",
+            "A"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "A",
+            "E",
+            "F",
+            "D"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "A",
+            "F",
+            "D",
+            "E"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "A",
+            "D",
+            "F",
+            "E"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "F",
+            "D",
+            "A",
+            "E"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "D",
+            "D",
+            "A",
+            "A",
+            "E",
+            "D",
+            "A",
+            "E"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "B",
+            "E",
+            "A"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "A",
+            "F",
+            "B",
+            "E"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "A",
+            "E",
+            "F",
+            "C",
+            "D",
+            "A",
+            "D",
+            "E"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Bb",
+      "mode": "major",
+      "name": "Bb Major",
+      "signature": {
+        "sharps": 0,
+        "flats": 2,
+        "accidentals": [
+          "Bb",
+          "Eb"
+        ]
+      },
+      "notes": [
+        "Bb",
+        "C",
+        "D",
+        "Eb",
+        "F",
+        "G",
+        "A"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "Bb",
+          "quality": "major",
+          "fullName": "Bb major"
+        },
+        {
+          "degree": "ii",
+          "chord": "C",
+          "quality": "minor",
+          "fullName": "C minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "D",
+          "quality": "minor",
+          "fullName": "D minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "Eb",
+          "quality": "major",
+          "fullName": "Eb major"
+        },
+        {
+          "degree": "V",
+          "chord": "F",
+          "quality": "major",
+          "fullName": "F major"
+        },
+        {
+          "degree": "vi",
+          "chord": "G",
+          "quality": "minor",
+          "fullName": "G minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "A",
+          "quality": "diminished",
+          "fullName": "A diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "Bb",
+          "quality": "major 7th",
+          "fullName": "Bb major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "C",
+          "quality": "minor 7th",
+          "fullName": "C minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "D",
+          "quality": "minor 7th",
+          "fullName": "D minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "Eb",
+          "quality": "major 7th",
+          "fullName": "Eb major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "F",
+          "quality": "dominant 7th",
+          "fullName": "F dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "G",
+          "quality": "minor 7th",
+          "fullName": "G minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "A",
+          "quality": "half-diminished 7th",
+          "fullName": "A half-diminished 7th"
+        }
+      ],
+      "relative": "G minor",
+      "parallel": "Bb minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "F",
+            "Bb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Bb",
+            "F",
+            "G",
+            "Eb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Bb",
+            "G",
+            "Eb",
+            "F"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "G",
+            "F"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "G",
+            "Eb",
+            "Bb",
+            "F"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Bb",
+            "Bb",
+            "Bb",
+            "Bb",
+            "Eb",
+            "Eb",
+            "Bb",
+            "Bb",
+            "F",
+            "Eb",
+            "Bb",
+            "F"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "C",
+            "F",
+            "Bb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Bb",
+            "G",
+            "C",
+            "F"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Bb",
+            "F",
+            "G",
+            "D",
+            "Eb",
+            "Bb",
+            "Eb",
+            "F"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "Bb",
+      "mode": "minor",
+      "name": "Bb Minor",
+      "signature": {
+        "sharps": 0,
+        "flats": 5,
+        "accidentals": [
+          "Bb",
+          "Eb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      },
+      "notes": [
+        "Bb",
+        "C",
+        "Db",
+        "Eb",
+        "F",
+        "Gb",
+        "Ab"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "Bb",
+          "quality": "minor",
+          "fullName": "Bb minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "C",
+          "quality": "diminished",
+          "fullName": "C diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "Db",
+          "quality": "major",
+          "fullName": "Db major"
+        },
+        {
+          "degree": "iv",
+          "chord": "Eb",
+          "quality": "minor",
+          "fullName": "Eb minor"
+        },
+        {
+          "degree": "v",
+          "chord": "F",
+          "quality": "minor",
+          "fullName": "F minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "Gb",
+          "quality": "major",
+          "fullName": "Gb major"
+        },
+        {
+          "degree": "VII",
+          "chord": "Ab",
+          "quality": "major",
+          "fullName": "Ab major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "Bb",
+          "quality": "minor 7th",
+          "fullName": "Bb minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "C",
+          "quality": "half-diminished 7th",
+          "fullName": "C half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "Db",
+          "quality": "major 7th",
+          "fullName": "Db major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "Eb",
+          "quality": "minor 7th",
+          "fullName": "Eb minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "F",
+          "quality": "minor 7th",
+          "fullName": "F minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "Gb",
+          "quality": "major 7th",
+          "fullName": "Gb major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "Ab",
+          "quality": "dominant 7th",
+          "fullName": "Ab dominant 7th"
+        }
+      ],
+      "relative": "Db major",
+      "parallel": "Bb major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "F",
+            "Bb"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "Bb",
+            "F",
+            "Gb",
+            "Eb"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "Bb",
+            "Gb",
+            "Eb",
+            "F"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "Bb",
+            "Eb",
+            "Gb",
+            "F"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "Gb",
+            "Eb",
+            "Bb",
+            "F"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "Bb",
+            "Bb",
+            "Bb",
+            "Bb",
+            "Eb",
+            "Eb",
+            "Bb",
+            "Bb",
+            "F",
+            "Eb",
+            "Bb",
+            "F"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "C",
+            "F",
+            "Bb"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "Bb",
+            "Gb",
+            "C",
+            "F"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "Bb",
+            "F",
+            "Gb",
+            "Db",
+            "Eb",
+            "Bb",
+            "Eb",
+            "F"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "B",
+      "mode": "major",
+      "name": "B Major",
+      "signature": {
+        "sharps": 5,
+        "flats": 0,
+        "accidentals": [
+          "F#",
+          "C#",
+          "G#",
+          "D#",
+          "A#"
+        ]
+      },
+      "notes": [
+        "B",
+        "C#",
+        "D#",
+        "E",
+        "F#",
+        "G#",
+        "A#"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "I",
+          "chord": "B",
+          "quality": "major",
+          "fullName": "B major"
+        },
+        {
+          "degree": "ii",
+          "chord": "C#",
+          "quality": "minor",
+          "fullName": "C# minor"
+        },
+        {
+          "degree": "iii",
+          "chord": "D#",
+          "quality": "minor",
+          "fullName": "D# minor"
+        },
+        {
+          "degree": "IV",
+          "chord": "E",
+          "quality": "major",
+          "fullName": "E major"
+        },
+        {
+          "degree": "V",
+          "chord": "F#",
+          "quality": "major",
+          "fullName": "F# major"
+        },
+        {
+          "degree": "vi",
+          "chord": "G#",
+          "quality": "minor",
+          "fullName": "G# minor"
+        },
+        {
+          "degree": "vii°",
+          "chord": "A#",
+          "quality": "diminished",
+          "fullName": "A# diminished"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "I",
+          "chord": "B",
+          "quality": "major 7th",
+          "fullName": "B major 7th"
+        },
+        {
+          "degree": "ii",
+          "chord": "C#",
+          "quality": "minor 7th",
+          "fullName": "C# minor 7th"
+        },
+        {
+          "degree": "iii",
+          "chord": "D#",
+          "quality": "minor 7th",
+          "fullName": "D# minor 7th"
+        },
+        {
+          "degree": "IV",
+          "chord": "E",
+          "quality": "major 7th",
+          "fullName": "E major 7th"
+        },
+        {
+          "degree": "V",
+          "chord": "F#",
+          "quality": "dominant 7th",
+          "fullName": "F# dominant 7th"
+        },
+        {
+          "degree": "vi",
+          "chord": "G#",
+          "quality": "minor 7th",
+          "fullName": "G# minor 7th"
+        },
+        {
+          "degree": "vii°",
+          "chord": "A#",
+          "quality": "half-diminished 7th",
+          "fullName": "A# half-diminished 7th"
+        }
+      ],
+      "relative": "G# minor",
+      "parallel": "B minor",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "B",
+            "E",
+            "F#",
+            "B"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "B",
+            "F#",
+            "G#",
+            "E"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "B",
+            "G#",
+            "E",
+            "F#"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "B",
+            "E",
+            "G#",
+            "F#"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "G#",
+            "E",
+            "B",
+            "F#"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "E",
+            "E",
+            "B",
+            "B",
+            "F#",
+            "E",
+            "B",
+            "F#"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "C#",
+            "F#",
+            "B"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "B",
+            "G#",
+            "C#",
+            "F#"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "B",
+            "F#",
+            "G#",
+            "D#",
+            "E",
+            "B",
+            "E",
+            "F#"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    },
+    {
+      "tonic": "B",
+      "mode": "minor",
+      "name": "B Minor",
+      "signature": {
+        "sharps": 2,
+        "flats": 0,
+        "accidentals": [
+          "F#",
+          "C#"
+        ]
+      },
+      "notes": [
+        "B",
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A"
+      ],
+      "diatonicChords": [
+        {
+          "degree": "i",
+          "chord": "B",
+          "quality": "minor",
+          "fullName": "B minor"
+        },
+        {
+          "degree": "ii°",
+          "chord": "C#",
+          "quality": "diminished",
+          "fullName": "C# diminished"
+        },
+        {
+          "degree": "III",
+          "chord": "D",
+          "quality": "major",
+          "fullName": "D major"
+        },
+        {
+          "degree": "iv",
+          "chord": "E",
+          "quality": "minor",
+          "fullName": "E minor"
+        },
+        {
+          "degree": "v",
+          "chord": "F#",
+          "quality": "minor",
+          "fullName": "F# minor"
+        },
+        {
+          "degree": "VI",
+          "chord": "G",
+          "quality": "major",
+          "fullName": "G major"
+        },
+        {
+          "degree": "VII",
+          "chord": "A",
+          "quality": "major",
+          "fullName": "A major"
+        }
+      ],
+      "seventhChords": [
+        {
+          "degree": "i",
+          "chord": "B",
+          "quality": "minor 7th",
+          "fullName": "B minor 7th"
+        },
+        {
+          "degree": "ii°",
+          "chord": "C#",
+          "quality": "half-diminished 7th",
+          "fullName": "C# half-diminished 7th"
+        },
+        {
+          "degree": "III",
+          "chord": "D",
+          "quality": "major 7th",
+          "fullName": "D major 7th"
+        },
+        {
+          "degree": "iv",
+          "chord": "E",
+          "quality": "minor 7th",
+          "fullName": "E minor 7th"
+        },
+        {
+          "degree": "v",
+          "chord": "F#",
+          "quality": "minor 7th",
+          "fullName": "F# minor 7th"
+        },
+        {
+          "degree": "VI",
+          "chord": "G",
+          "quality": "major 7th",
+          "fullName": "G major 7th"
+        },
+        {
+          "degree": "VII",
+          "chord": "A",
+          "quality": "dominant 7th",
+          "fullName": "A dominant 7th"
+        }
+      ],
+      "relative": "D major",
+      "parallel": "B major",
+      "commonProgressions": {
+        "I-IV-V-I": {
+          "chords": [
+            "B",
+            "E",
+            "F#",
+            "B"
+          ],
+          "description": "The most fundamental progression in Western music"
+        },
+        "I-V-vi-IV": {
+          "chords": [
+            "B",
+            "F#",
+            "G",
+            "E"
+          ],
+          "description": "The 'pop' progression used in countless hits"
+        },
+        "I-vi-IV-V": {
+          "chords": [
+            "B",
+            "G",
+            "E",
+            "F#"
+          ],
+          "description": "The '50s progression (doo-wop)"
+        },
+        "I-IV-vi-V": {
+          "chords": [
+            "B",
+            "E",
+            "G",
+            "F#"
+          ],
+          "description": "A common pop/rock variant"
+        },
+        "vi-IV-I-V": {
+          "chords": [
+            "G",
+            "E",
+            "B",
+            "F#"
+          ],
+          "description": "The 'sensitive' pop progression"
+        },
+        "12-bar blues": {
+          "chords": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "E",
+            "E",
+            "B",
+            "B",
+            "F#",
+            "E",
+            "B",
+            "F#"
+          ],
+          "description": "The foundation of blues and rock music"
+        },
+        "ii-V-I": {
+          "chords": [
+            "C#",
+            "F#",
+            "B"
+          ],
+          "description": "The most common jazz progression"
+        },
+        "I-vi-ii-V": {
+          "chords": [
+            "B",
+            "G",
+            "C#",
+            "F#"
+          ],
+          "description": "Circle of fifths pop progression"
+        },
+        "Pachelbel": {
+          "chords": [
+            "B",
+            "F#",
+            "G",
+            "D",
+            "E",
+            "B",
+            "E",
+            "F#"
+          ],
+          "description": "Canon in D progression"
+        }
+      }
+    }
+  ]
+}

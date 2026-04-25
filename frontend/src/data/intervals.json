@@ -1,0 +1,123 @@
+{
+  "generated": "2026-04-25T13:27:01.375388+00:00",
+  "count": 13,
+  "data": [
+    {
+      "semitones": 0,
+      "name": "Unison",
+      "shortName": "P1",
+      "quality": "perfect",
+      "consonance": "perfect",
+      "consonanceRank": 1,
+      "example": "C4 to C4"
+    },
+    {
+      "semitones": 1,
+      "name": "Minor Second",
+      "shortName": "m2",
+      "quality": "minor",
+      "consonance": "dissonant",
+      "consonanceRank": 3,
+      "example": "C4 to C#4"
+    },
+    {
+      "semitones": 2,
+      "name": "Major Second",
+      "shortName": "M2",
+      "quality": "major",
+      "consonance": "dissonant",
+      "consonanceRank": 3,
+      "example": "C4 to D4"
+    },
+    {
+      "semitones": 3,
+      "name": "Minor Third",
+      "shortName": "m3",
+      "quality": "minor",
+      "consonance": "imperfect",
+      "consonanceRank": 2,
+      "example": "C4 to D#4"
+    },
+    {
+      "semitones": 4,
+      "name": "Major Third",
+      "shortName": "M3",
+      "quality": "major",
+      "consonance": "imperfect",
+      "consonanceRank": 2,
+      "example": "C4 to E4"
+    },
+    {
+      "semitones": 5,
+      "name": "Perfect Fourth",
+      "shortName": "P4",
+      "quality": "perfect",
+      "consonance": "perfect",
+      "consonanceRank": 1,
+      "example": "C4 to F4"
+    },
+    {
+      "semitones": 6,
+      "name": "Tritone",
+      "shortName": "TT",
+      "quality": "augmented/diminished",
+      "consonance": "dissonant",
+      "consonanceRank": 3,
+      "example": "C4 to F#4"
+    },
+    {
+      "semitones": 7,
+      "name": "Perfect Fifth",
+      "shortName": "P5",
+      "quality": "perfect",
+      "consonance": "perfect",
+      "consonanceRank": 1,
+      "example": "C4 to G4"
+    },
+    {
+      "semitones": 8,
+      "name": "Minor Sixth",
+      "shortName": "m6",
+      "quality": "minor",
+      "consonance": "imperfect",
+      "consonanceRank": 2,
+      "example": "C4 to G#4"
+    },
+    {
+      "semitones": 9,
+      "name": "Major Sixth",
+      "shortName": "M6",
+      "quality": "major",
+      "consonance": "imperfect",
+      "consonanceRank": 2,
+      "example": "C4 to A4"
+    },
+    {
+      "semitones": 10,
+      "name": "Minor Seventh",
+      "shortName": "m7",
+      "quality": "minor",
+      "consonance": "dissonant",
+      "consonanceRank": 3,
+      "example": "C4 to A#4"
+    },
+    {
+      "semitones": 11,
+      "name": "Major Seventh",
+      "shortName": "M7",
+      "quality": "major",
+      "consonance": "dissonant",
+      "consonanceRank": 3,
+      "example": "C4 to B4"
+    },
+    {
+      "semitones": 12,
+      "name": "Octave",
+      "shortName": "P8",
+      "quality": "perfect",
+      "consonance": "perfect",
+      "consonanceRank": 1,
+      "example": "C4 to C5"
+    }
+  ]
+}
