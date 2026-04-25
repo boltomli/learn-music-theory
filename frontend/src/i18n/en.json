@@ -19,6 +19,12 @@
     "volume": "Volume",
     "playing": "Playing..."
   },
+  "backend": {
+    "offlineTitle": "Backend is offline",
+    "offlineDesc": "Some enhanced features are unavailable. The site works fully with pre-computed data.",
+    "retry": "Retry",
+    "retrying": "Checking…"
+  },
   "progress": {
     "unstarted": "Not started",
     "inProgress": "In progress",

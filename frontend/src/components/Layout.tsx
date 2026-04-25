@@ -4,12 +4,15 @@ import { useState } from 'react';
 import LanguageSwitcher from './LanguageSwitcher';
 import Sidebar from './Sidebar';
 import Breadcrumb from './Breadcrumb';
+import BackendOfflineNotice from './BackendOfflineNotice';
+import { useBackendStatus } from '../context/BackendContext';
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const { t } = useTranslation();
   const location = useLocation();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const isLanding = location.pathname === '/';
+  const { backendOnline, loading, recheck } = useBackendStatus();
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950">
@@ -64,6 +67,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <main className={`pt-16 min-h-screen transition-all duration-200 ${isLanding ? 'lg:pl-64' : 'lg:pl-64'}`}>
         <div className={`${isLanding ? '' : 'p-4 md:p-6 lg:p-8'}`}>
           {!isLanding && <Breadcrumb />}
+          {!loading && !backendOnline && (
+            <div className="mb-4">
+              <BackendOfflineNotice onRetry={recheck} retrying={loading} />
+            </div>
+          )}
           {children}
         </div>
       </main>

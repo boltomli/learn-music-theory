@@ -19,6 +19,12 @@
     "volume": "音量",
     "playing": "播放中..."
   },
+  "backend": {
+    "offlineTitle": "后端已离线",
+    "offlineDesc": "部分增强功能不可用。网站使用预计算数据正常运行。",
+    "retry": "重试",
+    "retrying": "检测中…"
+  },
   "progress": {
     "unstarted": "未开始",
     "inProgress": "进行中",
