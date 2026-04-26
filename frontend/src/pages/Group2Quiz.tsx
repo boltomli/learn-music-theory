@@ -75,7 +75,7 @@ const QUESTIONS: Question[] = [
     questionKey: 'group2.quiz.q4.question',
     tonic: 'D',
     scaleType: 'natural minor',
-    correctNotes: ['D', 'E', 'F', 'G', 'A', 'Bb', 'C'],
+    correctNotes: ['D', 'E', 'F', 'G', 'A', 'A#', 'C'],
   },
   // Mode Identification 1
   {
