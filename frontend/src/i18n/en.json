@@ -501,13 +501,85 @@
     "quiz": {
       "title": "Intervals & Chords Quiz",
       "submit": "Submit",
-      "next": "Next",
+      "next": "Next Question",
       "score": "Score",
       "correct": "Correct!",
       "incorrect": "Incorrect",
+      "correctAnswer": "Correct answer",
       "complete": "Quiz Complete!",
       "yourScore": "Your Score",
-      "backToHome": "Back to Home"
+      "backToHome": "Back to Home",
+      "viewResults": "View Results",
+      "retry": "Retry Quiz",
+      "nextGroup": "Next: Keys & Progressions",
+      "questionCount": "Question {{current}} of {{total}}",
+      "reset": "Reset",
+      "chordBuildInstruction": "Select {{count}} notes in order to build this chord. Click notes below to add, click a selected note to remove it.",
+      "clickNotesBelow": "Click notes below to build the chord...",
+      "selectNoteToAdd": "Click a note to add it to the chord:",
+      "resultPerfect": "Perfect score! Excellent understanding of intervals and chords!",
+      "resultGreat": "Great job! You have a solid grasp of intervals and chords.",
+      "resultGood": "Good effort! Review the material and try again.",
+      "resultNeedsWork": "Keep practicing! Review the introduction and demo pages.",
+      "categoryInterval": "Interval ID",
+      "categoryChordQuality": "Chord Quality",
+      "categoryChordBuild": "Chord Building",
+      "categoryInversion": "Inversions",
+      "q1": {
+        "question": "What interval has 7 semitones?",
+        "a": "Major Third",
+        "b": "Perfect Fourth",
+        "c": "Perfect Fifth",
+        "d": "Minor Sixth"
+      },
+      "q2": {
+        "question": "What interval has 4 semitones?",
+        "a": "Minor Third",
+        "b": "Major Third",
+        "c": "Perfect Fourth",
+        "d": "Tritone"
+      },
+      "q3": {
+        "question": "What interval has 3 semitones?",
+        "a": "Minor Third",
+        "b": "Major Third",
+        "c": "Major Second",
+        "d": "Perfect Fourth"
+      },
+      "q4": {
+        "question": "The notes C, E, G form which chord quality?",
+        "a": "Major Triad",
+        "b": "Minor Triad",
+        "c": "Diminished Triad",
+        "d": "Augmented Triad"
+      },
+      "q5": {
+        "question": "The notes C, D#, G form which chord quality?",
+        "a": "Major Triad",
+        "b": "Minor Triad",
+        "c": "Diminished Triad",
+        "d": "Augmented Triad"
+      },
+      "q6": {
+        "question": "Build a D minor triad (3 notes):"
+      },
+      "q7": {
+        "question": "Build an E major triad (3 notes):"
+      },
+      "q8": {
+        "question": "The notes E, G, C form which inversion of C major?",
+        "a": "Root Position",
+        "b": "1st Inversion",
+        "c": "2nd Inversion",
+        "d": "3rd Inversion"
+      },
+      "q9": {
+        "question": "The notes G, C, E form which inversion of C major?",
+        "a": "Root Position",
+        "b": "1st Inversion",
+        "c": "2nd Inversion",
+        "d": "3rd Inversion"
+      }
     }
   },
   "group4": {

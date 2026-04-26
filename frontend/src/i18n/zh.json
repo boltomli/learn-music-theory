@@ -505,9 +505,81 @@
       "score": "分数",
       "correct": "正确！",
       "incorrect": "错误",
+      "correctAnswer": "正确答案",
       "complete": "测验完成！",
       "yourScore": "你的分数",
-      "backToHome": "返回首页"
+      "backToHome": "返回首页",
+      "viewResults": "查看结果",
+      "retry": "重新测验",
+      "nextGroup": "下一项：调性与进行",
+      "questionCount": "第 {{current}} 题，共 {{total}} 题",
+      "reset": "重置",
+      "chordBuildInstruction": "按顺序选择 {{count}} 个音符来构建这个和弦。点击下方音符添加，点击已选择的音符可以移除。",
+      "clickNotesBelow": "点击下方音符来构建和弦...",
+      "selectNoteToAdd": "点击音符添加到和弦：",
+      "resultPerfect": "满分！你对音程与和弦有出色的理解！",
+      "resultGreat": "做得很好！你对音程与和弦有扎实的掌握。",
+      "resultGood": "不错！复习一下材料再试试。",
+      "resultNeedsWork": "继续练习！复习介绍和演示页面。",
+      "categoryInterval": "音程识别",
+      "categoryChordQuality": "和弦性质",
+      "categoryChordBuild": "和弦构建",
+      "categoryInversion": "转位识别",
+      "q1": {
+        "question": "7个半音是什么音程？",
+        "a": "大三度",
+        "b": "纯四度",
+        "c": "纯五度",
+        "d": "小六度"
+      },
+      "q2": {
+        "question": "4个半音是什么音程？",
+        "a": "小三度",
+        "b": "大三度",
+        "c": "纯四度",
+        "d": "三全音"
+      },
+      "q3": {
+        "question": "3个半音是什么音程？",
+        "a": "小三度",
+        "b": "大三度",
+        "c": "大二度",
+        "d": "纯四度"
+      },
+      "q4": {
+        "question": "音符 C、E、G 构成哪种和弦性质？",
+        "a": "大三和弦",
+        "b": "小三和弦",
+        "c": "减三和弦",
+        "d": "增三和弦"
+      },
+      "q5": {
+        "question": "音符 C、D#、G 构成哪种和弦性质？",
+        "a": "大三和弦",
+        "b": "小三和弦",
+        "c": "减三和弦",
+        "d": "增三和弦"
+      },
+      "q6": {
+        "question": "构建 D 小三和弦（3个音符）："
+      },
+      "q7": {
+        "question": "构建 E 大三和弦（3个音符）："
+      },
+      "q8": {
+        "question": "音符 E、G、C 是 C 大三和弦的哪种转位？",
+        "a": "原位",
+        "b": "第一转位",
+        "c": "第二转位",
+        "d": "第三转位"
+      },
+      "q9": {
+        "question": "音符 G、C、E 是 C 大三和弦的哪种转位？",
+        "a": "原位",
+        "b": "第一转位",
+        "c": "第二转位",
+        "d": "第三转位"
+      }
     }
   },
   "group4": {
