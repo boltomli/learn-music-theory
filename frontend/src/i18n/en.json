@@ -1196,5 +1196,25 @@
         "d": "Very fast"
       }
     }
+  },
+  "summary": {
+    "title": "Learning Summary",
+    "subtitle": "Your progress across all 5 groups",
+    "overallScore": "Overall Score",
+    "completedGroups": "Groups Completed",
+    "totalPoints": "Total Points",
+    "noScores": "No quiz scores yet. Complete quizzes to see your progress here!",
+    "groupScore": "Score",
+    "quizNotTaken": "Not attempted",
+    "viewDetails": "View Details",
+    "backToHome": "Back to Home",
+    "resetProgress": "Reset Progress",
+    "resetConfirm": "Are you sure you want to reset all progress? This cannot be undone.",
+    "quizScore": "Quiz Score",
+    "status": "Status",
+    "percentage": "Percentage",
+    "excellent": "Excellent",
+    "good": "Good",
+    "needsPractice": "Needs Practice"
   }
 }

@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import LandingPage from './pages/LandingPage';
+import SummaryPage from './pages/SummaryPage';
 import GroupIntro from './pages/GroupIntro';
 import Group1Intro from './pages/Group1Intro';
 import Group1Demo from './pages/Group1Demo';
@@ -44,6 +45,7 @@ function App() {
           <Route path="/group/:groupId/intro" element={<GroupIntro />} />
           <Route path="/group/:groupId/demo" element={<GroupDemo />} />
           <Route path="/group/:groupId/quiz" element={<GroupQuiz />} />
+          <Route path="/summary" element={<SummaryPage />} />
         </Routes>
       </Layout>
     </BrowserRouter>

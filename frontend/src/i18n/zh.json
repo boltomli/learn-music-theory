@@ -1196,5 +1196,25 @@
         "d": "极快"
       }
     }
+  },
+  "summary": {
+    "title": "学习总结",
+    "subtitle": "您在全部5个学习组中的进度",
+    "overallScore": "总分",
+    "completedGroups": "已完成组数",
+    "totalPoints": "总得分",
+    "noScores": "暂无测验成绩。完成测验后即可在此查看进度！",
+    "groupScore": "得分",
+    "quizNotTaken": "未作答",
+    "viewDetails": "查看详情",
+    "backToHome": "返回首页",
+    "resetProgress": "重置进度",
+    "resetConfirm": "确定要重置所有进度吗？此操作不可撤销。",
+    "quizScore": "测验得分",
+    "status": "状态",
+    "percentage": "百分比",
+    "excellent": "优秀",
+    "good": "良好",
+    "needsPractice": "需要练习"
   }
 }
