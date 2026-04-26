@@ -1,5 +1,7 @@
 # Music Theory Learning Website / 乐理学习网站
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 A bilingual (Chinese + English) interactive music theory learning website with 5 progressive groups, each containing introduction, demonstration, and quiz pages.
 
 ## Architecture
@@ -134,4 +136,6 @@ The API server starts at **http://localhost:5000**. The frontend automatically d
 
 ## License
 
-MIT
+This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE).
+
+You are free to share and adapt this material for non-commercial purposes, as long as you provide attribution. See the [LICENSE](LICENSE) file for details.
