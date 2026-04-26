@@ -12,6 +12,7 @@ import Group3Intro from './pages/Group3Intro';
 import Group3Demo from './pages/Group3Demo';
 import Group3Quiz from './pages/Group3Quiz';
 import Group4Intro from './pages/Group4Intro';
+import Group4Demo from './pages/Group4Demo';
 import GroupDemo from './pages/GroupDemo';
 import GroupQuiz from './pages/GroupQuiz';
 
@@ -31,6 +32,7 @@ function App() {
           <Route path="/group/3/demo" element={<Group3Demo />} />
           <Route path="/group/3/quiz" element={<Group3Quiz />} />
           <Route path="/group/4/intro" element={<Group4Intro />} />
+          <Route path="/group/4/demo" element={<Group4Demo />} />
           <Route path="/group/:groupId/intro" element={<GroupIntro />} />
           <Route path="/group/:groupId/demo" element={<GroupDemo />} />
           <Route path="/group/:groupId/quiz" element={<GroupQuiz />} />
