@@ -1099,13 +1099,102 @@
     "quiz": {
       "title": "Composition & Rhythm Quiz",
       "submit": "Submit",
-      "next": "Next",
+      "next": "Next Question",
       "score": "Score",
       "correct": "Correct!",
       "incorrect": "Incorrect",
       "complete": "Quiz Complete!",
       "yourScore": "Your Score",
-      "backToHome": "Back to Home"
+      "backToHome": "Back to Home",
+      "viewResults": "View Results",
+      "retry": "Retry Quiz",
+      "nextGroup": "Next: Composition & Rhythm",
+      "questionCount": "Question {{current}} of {{total}}",
+      "resultPerfect": "Perfect score! Excellent understanding of rhythm and composition!",
+      "resultGreat": "Great job! You have a solid grasp of rhythm and composition concepts.",
+      "resultGood": "Good effort! Review the material and try again.",
+      "resultNeedsWork": "Keep practicing! Review the introduction and demo pages.",
+      "categoryTimeSignature": "Time Signatures",
+      "categoryNoteDuration": "Note Durations",
+      "categoryDrumPattern": "Drum Patterns",
+      "categoryScoreReading": "Score Reading",
+      "q1": {
+        "question": "In 4/4 time, how many beats are in each measure?",
+        "a": "2 beats",
+        "b": "3 beats",
+        "c": "4 beats",
+        "d": "6 beats"
+      },
+      "q2": {
+        "question": "Which time signature is commonly known as 'Waltz Time'?",
+        "a": "3/4",
+        "b": "4/4",
+        "c": "6/8",
+        "d": "2/4"
+      },
+      "q3": {
+        "question": "In 6/8 time, how are the six eighth-note beats grouped?",
+        "a": "Six equal beats",
+        "b": "Two groups of three",
+        "c": "Three groups of two",
+        "d": "Four groups with two extra"
+      },
+      "q4": {
+        "question": "How many beats does a whole note last in 4/4 time?",
+        "a": "1 beat",
+        "b": "2 beats",
+        "c": "4 beats",
+        "d": "8 beats"
+      },
+      "q5": {
+        "question": "How many eighth notes fit into one quarter note?",
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "q6": {
+        "question": "A dot after a note increases its duration by what fraction?",
+        "a": "Double its value",
+        "b": "One quarter of its value",
+        "c": "Half its original value",
+        "d": "One third of its value"
+      },
+      "q7": {
+        "question": "In a standard rock beat, which drum provides the backbeat on beats 2 and 4?",
+        "a": "Kick drum",
+        "b": "Snare drum",
+        "c": "Hi-hat",
+        "d": "Crash cymbal"
+      },
+      "q8": {
+        "question": "What does the hi-hat typically play in a basic rock beat?",
+        "a": "Quarter notes only",
+        "b": "Steady eighth notes",
+        "c": "Whole notes",
+        "d": "Random accents"
+      },
+      "q9": {
+        "question": "What does the dynamic marking 'ff' mean?",
+        "a": "Very soft",
+        "b": "Moderately loud",
+        "c": "Very loud (fortissimo)",
+        "d": "Gradually louder"
+      },
+      "q10": {
+        "question": "How many lines does a standard musical staff have?",
+        "a": "3",
+        "b": "4",
+        "c": "6",
+        "d": "5"
+      },
+      "q11": {
+        "question": "What does the tempo marking 'Allegro' indicate?",
+        "a": "Fast",
+        "b": "Slow",
+        "c": "Moderate",
+        "d": "Very fast"
+      }
     }
   }
 }
