@@ -607,7 +607,7 @@ function RhythmBuilderSection() {
 
 // ─── Section 3: Drum Pattern Browser ─────────────────────────────────────────
 
-function DrumPatternBrowserSection() {
+function DrumPatternBrowserSection({ onDrumPatternSelect }: { onDrumPatternSelect: (pattern: DrumPattern | null) => void }) {
   const { t } = useTranslation();
   const [selectedCategory, setSelectedCategory] = useState('catRock');
   const [playingPattern, setPlayingPattern] = useState<string | null>(null);
@@ -633,7 +633,8 @@ function DrumPatternBrowserSection() {
     Tone.getTransport().stop();
     Tone.getTransport().cancel();
     setPlayingPattern(null);
-  }, []);
+    onDrumPatternSelect(null);
+  }, [onDrumPatternSelect]);
 
   const handlePlay = useCallback(async (pattern: DrumPattern) => {
     if (playingPattern === pattern.name) {
@@ -686,6 +687,7 @@ function DrumPatternBrowserSection() {
     seq.start(0);
     Tone.getTransport().start();
     setPlayingPattern(pattern.name);
+    onDrumPatternSelect(pattern);
 
     // Auto-stop after 2 measures
     const measureMs = (60 / bpm) * 4 * 1000;
@@ -697,7 +699,7 @@ function DrumPatternBrowserSection() {
       crash.dispose();
       tom.dispose();
     }, measureMs * 2 + 200);
-  }, [playingPattern, bpm, stopPlayback]);
+  }, [playingPattern, bpm, stopPlayback, onDrumPatternSelect]);
 
   return (
     <section aria-labelledby="section-drum-patterns" className="space-y-6">
@@ -797,11 +799,16 @@ function DrumPatternBrowserSection() {
 
 const OCTAVES = [3, 4, 5];
 
-function ScoreEditorSection() {
+interface ScoreEditorSectionProps {
+  parts: ScorePart[];
+  setParts: React.Dispatch<React.SetStateAction<ScorePart[]>>;
+  nextId: number;
+  setNextId: React.Dispatch<React.SetStateAction<number>>;
+}
+
+function ScoreEditorSection({ parts, setParts, nextId, setNextId }: ScoreEditorSectionProps) {
   const { t } = useTranslation();
   const { playChord, stop } = useSharedAudio();
-  const [parts, setParts] = useState<ScorePart[]>([]);
-  const [nextId, setNextId] = useState(1);
   const [selectedNote, setSelectedNote] = useState('C');
   const [selectedOctave, setSelectedOctave] = useState(4);
   const [selectedDuration, setSelectedDuration] = useState('4n');
@@ -812,11 +819,11 @@ function ScoreEditorSection() {
     const name = `${t(`group5.demo.${instrument}`)} ${parts.length + 1}`;
     setParts((prev) => [...prev, { id: nextId, name, instrument, notes: [] }]);
     setNextId((n) => n + 1);
-  }, [nextId, parts.length, t]);
+  }, [nextId, parts.length, t, setParts, setNextId]);
 
   const removePart = useCallback((id: number) => {
     setParts((prev) => prev.filter((p) => p.id !== id));
-  }, []);
+  }, [setParts]);
 
   const addNoteToPart = useCallback((partId: number) => {
     setParts((prev) =>
@@ -826,11 +833,11 @@ function ScoreEditorSection() {
           : p,
       ),
     );
-  }, [selectedNote, selectedOctave, selectedDuration]);
+  }, [selectedNote, selectedOctave, selectedDuration, setParts]);
 
   const clearPart = useCallback((partId: number) => {
     setParts((prev) => prev.map((p) => (p.id === partId ? { ...p, notes: [] } : p)));
-  }, []);
+  }, [setParts]);
 
   const handlePlayScore = useCallback(async () => {
     if (isPlaying) {
@@ -1324,6 +1331,13 @@ export default function Group5Demo() {
   const { t } = useTranslation();
   const { markVisited } = useProgress();
 
+  // Lifted state: score editor parts shared with MIDI export
+  const [parts, setParts] = useState<ScorePart[]>([]);
+  const [nextId, setNextId] = useState(1);
+
+  // Lifted state: selected drum pattern shared with MIDI export
+  const [selectedDrumPattern, setSelectedDrumPattern] = useState<DrumPattern | null>(null);
+
   useEffect(() => {
     markVisited(5, 'demo');
   }, [markVisited]);
@@ -1351,12 +1365,12 @@ export default function Group5Demo() {
       <hr className="border-gray-200 dark:border-gray-700" />
 
       {/* Drum Pattern Browser */}
-      <DrumPatternBrowserSection />
+      <DrumPatternBrowserSection onDrumPatternSelect={setSelectedDrumPattern} />
 
       <hr className="border-gray-200 dark:border-gray-700" />
 
       {/* Score Editor */}
-      <ScoreEditorSection />
+      <ScoreEditorSection parts={parts} setParts={setParts} nextId={nextId} setNextId={setNextId} />
 
       <hr className="border-gray-200 dark:border-gray-700" />
 
@@ -1366,7 +1380,7 @@ export default function Group5Demo() {
       <hr className="border-gray-200 dark:border-gray-700" />
 
       {/* MIDI Export Tool */}
-      <MidiExportSection parts={[]} drumPattern={null} />
+      <MidiExportSection parts={parts} drumPattern={selectedDrumPattern} />
 
       {/* Navigation */}
       <div className="flex flex-wrap gap-3 pt-4 pb-8 border-t border-gray-200 dark:border-gray-700">
