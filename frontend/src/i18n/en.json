@@ -764,13 +764,103 @@
     "quiz": {
       "title": "Keys & Progressions Quiz",
       "submit": "Submit",
-      "next": "Next",
+      "next": "Next Question",
       "score": "Score",
       "correct": "Correct!",
       "incorrect": "Incorrect",
       "complete": "Quiz Complete!",
       "yourScore": "Your Score",
-      "backToHome": "Back to Home"
+      "backToHome": "Back to Home",
+      "viewResults": "View Results",
+      "retry": "Retry Quiz",
+      "nextGroup": "Next: Composition & Rhythm",
+      "questionCount": "Question {{current}} of {{total}}",
+      "resultPerfect": "Perfect score! Excellent understanding of keys and progressions!",
+      "resultGreat": "Great job! You have a solid grasp of keys and progressions.",
+      "resultGood": "Good effort! Review the material and try again.",
+      "resultNeedsWork": "Keep practicing! Review the introduction and demo pages.",
+      "categoryKeyID": "Key Identification",
+      "categoryRomanNumeral": "Roman Numeral Analysis",
+      "categoryProgression": "Progression Completion",
+      "categorySecondaryDominant": "Secondary Dominants",
+      "categoryKeyRelation": "Relative & Parallel Keys",
+      "q1": {
+        "question": "Which major key has 2 sharps: F♯ and C♯?",
+        "a": "A major",
+        "b": "B major",
+        "c": "D major",
+        "d": "G major"
+      },
+      "q2": {
+        "question": "Which major key has 3 flats: B♭, E♭, and A♭?",
+        "a": "A♭ major",
+        "b": "E♭ major",
+        "c": "B♭ major",
+        "d": "D♭ major"
+      },
+      "q3": {
+        "question": "Which major key has 1 sharp: F♯?",
+        "a": "D major",
+        "b": "A major",
+        "c": "G major",
+        "d": "C major"
+      },
+      "q4": {
+        "question": "In the key of C major, what Roman numeral represents the chord D minor (D–F–A)?",
+        "a": "I",
+        "b": "ii",
+        "c": "IV",
+        "d": "V"
+      },
+      "q5": {
+        "question": "In the key of G major, what Roman numeral represents the chord E minor (E–G–B)?",
+        "a": "ii",
+        "b": "iii",
+        "c": "vi",
+        "d": "IV"
+      },
+      "q6": {
+        "question": "Complete this standard progression in C major: I – IV – ___ – I",
+        "a": "IV",
+        "b": "vi",
+        "c": "V",
+        "d": "iii"
+      },
+      "q7": {
+        "question": "Complete this popular pop progression: I – V – ___ – IV",
+        "a": "IV",
+        "b": "vi",
+        "c": "ii",
+        "d": "iii"
+      },
+      "q8": {
+        "question": "In C major, the secondary dominant V/V resolves to which diatonic chord?",
+        "a": "IV (F major)",
+        "b": "V (G major)",
+        "c": "vi (A minor)",
+        "d": "ii (D minor)"
+      },
+      "q9": {
+        "question": "In C major, the secondary dominant V/vi resolves to which diatonic chord?",
+        "a": "V (G major)",
+        "b": "IV (F major)",
+        "c": "iii (E minor)",
+        "d": "vi (A minor)"
+      },
+      "q10": {
+        "question": "What is the relative minor of C major?",
+        "a": "A minor",
+        "b": "D minor",
+        "c": "E minor",
+        "d": "G minor"
+      },
+      "q11": {
+        "question": "What is the parallel minor of D major?",
+        "a": "B minor",
+        "b": "F♯ minor",
+        "c": "D minor",
+        "d": "A minor"
+      }
     }
   },
   "group5": {

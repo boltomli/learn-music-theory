@@ -770,7 +770,97 @@
       "incorrect": "错误",
       "complete": "测验完成！",
       "yourScore": "你的分数",
-      "backToHome": "返回首页"
+      "backToHome": "返回首页",
+      "viewResults": "查看结果",
+      "retry": "重新测验",
+      "nextGroup": "下一项：作曲与节奏",
+      "questionCount": "第 {{current}} 题，共 {{total}} 题",
+      "resultPerfect": "满分！你对调性与进行有出色的理解！",
+      "resultGreat": "做得很好！你对调性与进行有扎实的掌握。",
+      "resultGood": "不错！复习一下材料再试试。",
+      "resultNeedsWork": "继续练习！复习介绍和演示页面。",
+      "categoryKeyID": "调性识别",
+      "categoryRomanNumeral": "罗马数字分析",
+      "categoryProgression": "进行补全",
+      "categorySecondaryDominant": "副属和弦",
+      "categoryKeyRelation": "关系调与平行调",
+      "q1": {
+        "question": "哪个大调有2个升号：F♯ 和 C♯？",
+        "a": "A 大调",
+        "b": "B 大调",
+        "c": "D 大调",
+        "d": "G 大调"
+      },
+      "q2": {
+        "question": "哪个大调有3个降号：B♭、E♭ 和 A♭？",
+        "a": "A♭ 大调",
+        "b": "E♭ 大调",
+        "c": "B♭ 大调",
+        "d": "D♭ 大调"
+      },
+      "q3": {
+        "question": "哪个大调有1个升号：F♯？",
+        "a": "D 大调",
+        "b": "A 大调",
+        "c": "G 大调",
+        "d": "C 大调"
+      },
+      "q4": {
+        "question": "在 C 大调中，D 小三和弦（D–F–A）的罗马数字标记是什么？",
+        "a": "I",
+        "b": "ii",
+        "c": "IV",
+        "d": "V"
+      },
+      "q5": {
+        "question": "在 G 大调中，E 小三和弦（E–G–B）的罗马数字标记是什么？",
+        "a": "ii",
+        "b": "iii",
+        "c": "vi",
+        "d": "IV"
+      },
+      "q6": {
+        "question": "补全 C 大调的标准进行：I – IV – ___ – I",
+        "a": "IV",
+        "b": "vi",
+        "c": "V",
+        "d": "iii"
+      },
+      "q7": {
+        "question": "补全这个流行进行：I – V – ___ – IV",
+        "a": "IV",
+        "b": "vi",
+        "c": "ii",
+        "d": "iii"
+      },
+      "q8": {
+        "question": "在 C 大调中，副属和弦 V/V 解决到哪个正三和弦？",
+        "a": "IV（F 大三和弦）",
+        "b": "V（G 大三和弦）",
+        "c": "vi（A 小三和弦）",
+        "d": "ii（D 小三和弦）"
+      },
+      "q9": {
+        "question": "在 C 大调中，副属和弦 V/vi 解决到哪个正三和弦？",
+        "a": "V（G 大三和弦）",
+        "b": "IV（F 大三和弦）",
+        "c": "iii（E 小三和弦）",
+        "d": "vi（A 小三和弦）"
+      },
+      "q10": {
+        "question": "C 大调的关系小调是什么？",
+        "a": "A 小调",
+        "b": "D 小调",
+        "c": "E 小调",
+        "d": "G 小调"
+      },
+      "q11": {
+        "question": "D 大调的平行小调是什么？",
+        "a": "B 小调",
+        "b": "F♯ 小调",
+        "c": "D 小调",
+        "d": "A 小调"
+      }
     }
   },
   "group5": {
