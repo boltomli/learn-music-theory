@@ -134,6 +134,12 @@ The API server starts at **http://localhost:5000**. The frontend automatically d
 3. Set start command: `cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT`
 4. The frontend will automatically detect and connect to the backend
 
+## Acknowledgements / 致谢
+
+- **[pytheory](https://github.com/kennethreitz/pytheory)** — Music theory engine powering the backend and data generation / 为后端和数据生成提供乐理计算支持
+- **mimo-v2.5-pro** — Large language model driving the development of this project / 驱动本项目开发的大语言模型
+- Token usage: ~173M tokens from initialization to first release / 从项目初始化到初版完成约消耗 173M tokens
+
 ## License
 
 This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE).
