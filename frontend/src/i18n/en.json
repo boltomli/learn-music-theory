@@ -282,13 +282,74 @@
     "quiz": {
       "title": "Scales & Modes Quiz",
       "submit": "Submit",
-      "next": "Next",
+      "next": "Next Question",
       "score": "Score",
       "correct": "Correct!",
       "incorrect": "Incorrect",
+      "correctAnswer": "Correct answer",
       "complete": "Quiz Complete!",
       "yourScore": "Your Score",
-      "backToHome": "Back to Home"
+      "backToHome": "Back to Home",
+      "viewResults": "View Results",
+      "retry": "Retry Quiz",
+      "nextGroup": "Next: Intervals & Chords",
+      "questionCount": "Question {{current}} of {{total}}",
+      "reset": "Reset",
+      "scaleBuildInstruction": "Select {{count}} notes in order to build this scale. Click notes below to add, click a selected note to remove it.",
+      "clickNotesBelow": "Click notes below to build the scale...",
+      "selectNoteToAdd": "Click a note to add it to the scale:",
+      "resultPerfect": "Perfect score! Excellent understanding of scales and modes!",
+      "resultGreat": "Great job! You have a solid grasp of scales and modes.",
+      "resultGood": "Good effort! Review the material and try again.",
+      "resultNeedsWork": "Keep practicing! Review the introduction and demo pages.",
+      "q1": {
+        "question": "Which scale do these notes belong to: C, D, E, F, G, A, B?",
+        "a": "C Major",
+        "b": "C Natural Minor",
+        "c": "C Harmonic Minor",
+        "d": "C Dorian"
+      },
+      "q2": {
+        "question": "Which scale has the notes: A, B, C, D, E, F, G?",
+        "a": "A Major",
+        "b": "A Natural Minor",
+        "c": "A Harmonic Minor",
+        "d": "A Dorian"
+      },
+      "q3": {
+        "question": "Build the G Major scale (7 notes):"
+      },
+      "q4": {
+        "question": "Build the D Natural Minor scale (7 notes):"
+      },
+      "q5": {
+        "question": "Which mode has a raised 4th degree compared to the major scale?",
+        "a": "Ionian",
+        "b": "Lydian",
+        "c": "Mixolydian",
+        "d": "Phrygian"
+      },
+      "q6": {
+        "question": "Which mode has a lowered 2nd degree compared to the natural minor scale?",
+        "a": "Dorian",
+        "b": "Aeolian",
+        "c": "Phrygian",
+        "d": "Locrian"
+      },
+      "q7": {
+        "question": "What is the 5th degree of a scale called?",
+        "a": "Tonic",
+        "b": "Dominant",
+        "c": "Mediant",
+        "d": "Subdominant"
+      },
+      "q8": {
+        "question": "What is the 6th degree of a scale called?",
+        "a": "Subdominant",
+        "b": "Leading Tone",
+        "c": "Supertonic",
+        "d": "Submediant"
+      }
     }
   },
   "group3": {
